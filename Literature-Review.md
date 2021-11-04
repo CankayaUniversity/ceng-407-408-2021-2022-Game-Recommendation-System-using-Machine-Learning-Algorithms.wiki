@@ -47,6 +47,7 @@ Steam’s recommendation system is based on the user's history of chosen games. 
 When we rate a TV show or movie on IMDb it recommends other shows or movies based on important details like cast, genre, sub-genre, plot and summary.
 
 https://cdn.builtin.com/sites/www.builtin.com/files/styles/ckeditor_optimize/public/inline-images/national/recommendation-system-machine-learning-imdb.png
+
 [2]
 
 As we can see above, I was recommended to rate Frozen Planet because I've watched David Attenborough’s wildlife documentary series. In this case, IMDb suggested this to me based on the cast of the series.
