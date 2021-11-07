@@ -3,9 +3,9 @@ Welcome to the CENG 407-408 2021-2022 Game Recommendation System Using Machine L
 Serdar Arslan<br>
 <br>
 ## Team Members<br>
-Kutay Kabadaş c1711039<br>
-Berfin Varlı c1711068<br>
-Tolga Bolat c1711008<br>
+Kutay Kabadaş 201711039<br>
+Berfin Varlı 201711068<br>
+Tolga Bolat 201711008<br>
 <br>
 <br>
 ## Useful Links<br>
