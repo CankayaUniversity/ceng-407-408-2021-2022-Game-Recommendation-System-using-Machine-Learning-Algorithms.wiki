@@ -86,7 +86,9 @@ The user must have an internet connection and an android phone.
 ## 3.2 Functional Requirements
 
 ![Use Case Diagram](https://imgur.com/a/5LwzEWd )
+
 <br>
+
 |  | |
 | --- | --- | 
 | Use Case Number | 1 |
