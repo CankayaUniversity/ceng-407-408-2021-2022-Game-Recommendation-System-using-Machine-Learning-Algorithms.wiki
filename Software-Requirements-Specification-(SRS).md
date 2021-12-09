@@ -34,7 +34,7 @@ RecoSystem is developed with machine learning algorithms to recommend games whic
 * Users register to RecoSystem.
 * RecoSystem will ask users to rate the games on a scale of 1-5 to see if they like the games. 5 means a like, 1 means a dislike at all.
 * RecoSystem will check its data about the games user rates, obtain its tags, checks related games accordingly and, based on the algorithm gets the best results.
-* RecoSystem will use the Python Pandas Data Analysis Library to check its datasets, and use Content-based, Collaborative and Hybrid filtering to give the best results. 
+* RecoSystem will use the Python Pandas Data Analysis Library to check its datasets, and display recommendation algorithm results. 
 * RecoSystem redirects the user to the recommendation page which is the outcome of the algorithm.
 * RecoSystem will also use Popularity-Based Recommendation Systems to show users the TOP10 most liked games to help users what the community is rating best.
 * RecoSystem shows the user all the games the user can like, decreasing accordingly. Also shows users the Top 10 games most liked.
@@ -59,7 +59,9 @@ RecoSystem is developed with machine learning algorithms to recommend games whic
 * Admin can add newly released games.
 * Admin can remove/hide offensive comments.
 
-
+### 2.2.3 System
+* System provides model with algorithm.
+* System checks clock.
 
 
 ## 2.3 General Constraints and Assumptions
@@ -70,7 +72,7 @@ It will be assumed that users will have an internet connection. Internet connect
 # 3. REQUIREMENTS SPECIFICATION 
 ## 3.1 External Interface Requirements 
 ### 3.1.1. User Interfaces
-The user interface of our application will be in English. However, in later versions there will be multiple language selection options. The system will be quite understandable and easy to use. RecoSystem will be necessary for users to register and login to the application. There will be a home screen, a profile section for users and a game profile section. 
+The user interface of our application will be in English. However, in later versions there will be multiple language selection options. The system will be quite understandable and easy to use. RecoSystem will be necessary for users to register and login to the application. There will be a home screen, recommendation page, a profile section for users and a game profile section. 
 
 ### 3.1.2. Hardware Interfaces 
 Mobile phones support 5.1 lollipop and higher and IOS version is to be decided.
@@ -271,9 +273,63 @@ The user must have an internet connection and an android phone.
 | Exceptional Situations & Alternative Flow | - |
 | Postcondition | Comment is shown on the game profile. |
 
+<br>
 
+| | |
+| -- | -- |
+| Use Case Number | 14 |
+| Use Case Name | Check Recommended Games |
+| Summary | Actors check the recommendation page to see recommended games. |
+| Actor | User, Admin |
+| Trigger | Actors click on the Recommended Games page. |
+| Precondition | Actors chose tags and liked games when they first login. |
+| Scenario | Actors click on the Recommended Games page button from the home page. <br> Actors can see recommended games that algorithm has provided. |
+| Exceptional Stiuations & Alternative Flow | - |
+| Postcondition | Actors can see recommended games. |
 
+<br>
 
+| | |
+| -- | -- |
+| Use Case Number | 15 |
+| Use Case Name | Create Model |
+| Summary | System recommendation algorithm creates model |
+| Actor | User, Admin, System |
+| Trigger | After Actors’s first time login process ends. |
+| Precondition | First time login. |
+| Scenario | Actors first time log in. <br> After Actors chose tags and liked games, algorithm creates model. |
+| Exceptional Stiuations & Alternative Flow | If no user or admin has logged in yet, <br> Algorithm uses raw dataset to create model. |
+| Postcondition | Model created for recommending games. |
+
+<br>
+
+| | |
+| -- | -- |
+| Use Case Number | 16 |
+| Use Case Name | Update Model |
+| Summary | Every 24 hours System updates model. |
+| Actor | System |
+| Trigger | Every 24 hours at 12am |
+| Precondition |  A model has been created before. |
+| Scenario | System checks if the clock is 12am. <br> System considers last 24 hours datas to update the model. |
+| Exceptional Stiuations & Alternative Flow | Even though no new data processed last 24  |
+| Postcondition | New model created based on the old model. |
+
+<br>
+
+| | |
+| -- | -- |
+| Use Case Number | 17 |
+| Use Case Name | Get Recommendations |
+| Summary | User views the recommendations. |
+| Actor | Admin, User |
+| Trigger | View Recommendation Page |
+| Precondition | Actor clicks the recommendation page by button of the home page. |
+| Scenario | Actor logs in to the system. <br> Actor clicks on the recommendation page from the button of the home page. |
+| Exceptional Stiuations & Alternative Flow | - |
+| Postcondition | Actor can view recommended games |
+
+<br>
 
 
 ## 3.3 Software System attributes 
