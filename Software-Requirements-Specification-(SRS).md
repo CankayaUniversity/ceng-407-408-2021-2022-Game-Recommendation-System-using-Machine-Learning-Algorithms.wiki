@@ -32,6 +32,7 @@ This document is prepared in accordance with the IEEE Std 1016-2009 [5], IEEE Re
 RecoSystem is developed with machine learning algorithms to recommend games which will be implemented using Python. It will be designed as a mobile application. The development of the RecoSystem application will be implemented with React Native. For the database Firebase Database will be used.
 	
 * Users register to RecoSystem.
+* User will choose tags that they like to play.
 * RecoSystem will ask users to rate the games on a scale of 1-5 to see if they like the games. 5 means a like, 1 means a dislike at all.
 * RecoSystem will check its data about the games user rates, obtain its tags, checks related games accordingly and, based on the algorithm gets the best results.
 * RecoSystem will use the Python Pandas Data Analysis Library to check its datasets, and display recommendation algorithm results. 
