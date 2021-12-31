@@ -51,7 +51,7 @@ These Diagrams show how the user interacts with the system and the capabilities 
 
 ![Activity Diagram](https://media.discordapp.net/attachments/895701374162051086/926143023140708362/unknown.png?width=608&height=676)
 ## 2.4 Class Diagram
-![Class Diagram](https://cdn.discordapp.com/attachments/895701374162051086/926444240148508702/unknown.png)
+![Class Diagram](https://cdn.discordapp.com/attachments/895701374162051086/926446676120596480/unknown.png)
 
 
 ## 2.5 Architectural Design
