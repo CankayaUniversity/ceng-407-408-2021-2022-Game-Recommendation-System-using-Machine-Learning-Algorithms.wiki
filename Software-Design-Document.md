@@ -56,6 +56,7 @@ These Diagrams show how the user interacts with the system and the capabilities 
 
 ## 2.5 Architectural Design
 ![Architectural Design](https://media.discordapp.net/attachments/895701374162051086/926437163812417566/Untitled_Diagram.png)
+
 Application Server: An application server is used to keep the selections made for the recommendation, to keep the application up-to-date, such as the initial registration information.
 
 Database Server: The data or backend layer of a web application is the database server, which handles system data and transports data to and from the system database.
@@ -70,7 +71,7 @@ Database Server: The data or backend layer of a web application is the database 
 
 
 ## 3.2 User Tag Settings Page
-After registering, this page will appear.
+After registering, this page will appear.<br><br>
 ![Select Tag ](https://media.discordapp.net/attachments/895701374162051086/925814218517786644/unknown.png)
 
 
@@ -87,7 +88,9 @@ After registering, this page will appear.
 
 ## 3.3 User Liked Games Page
 After registering and choosing your favorite game tags, a page appears where you can rate the games you have played and liked before.
+<br><br>
 ![Liked Games](https://media.discordapp.net/attachments/895701374162051086/925819597427466301/unknown.png?width=543&height=676)
+
 
 
 
@@ -103,22 +106,25 @@ After registering and choosing your favorite game tags, a page appears where you
 
 
 ## 3.5 Home Page
+After logging in, you will be directed to the homepage. On this page, there are recommendations given by the system based on your previous selections. You can also see the 10 most liked games on this page. <br><br>
 ![Home Page](https://media.discordapp.net/attachments/895701374162051086/925826035629559880/unknown.png?width=475&height=676)
-After logging in, you will be directed to the homepage. On this page, there are recommendations given by the system based on your previous selections. You can also see the 10 most liked games on this page.
+
 
 
 
 
 ## 3.6 Profile Page
+When you click the profile icon in the upper right, you will come to your profile page. You can see and change the tags you like from the games you have previously rated. <br><br>
 ![Profile Page](https://media.discordapp.net/attachments/895701374162051086/926128738041749514/unknown.png?width=523&height=676)
-When you click the profile icon in the upper right, you will come to your profile page. You can see and change the tags you like from the games you have previously rated.
+
 
 
 
 
 ## 3.7 Game Profile Page
+Each game will have its own page. Information about the game, comments and used rates can be seen here. <br>
 ![Game Profile Page](https://media.discordapp.net/attachments/895701374162051086/926131164853444658/unknown.png?width=535&height=675)
-Each game will have its own page. Information about the game, comments and used rates can be seen here.
+
 
 
 
