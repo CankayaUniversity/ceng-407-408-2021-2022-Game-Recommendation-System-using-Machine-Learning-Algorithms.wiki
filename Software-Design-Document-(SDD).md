@@ -9,13 +9,13 @@ The project aims to recommend video games using user data and applying certain a
 | App 				| Application |
 | User				| The person using and interacting with the system. | 
 | ML				| Machine Learning |
-| Android			| Android is a mobile operating system which is based on a derived Linux kernel.  | 
-| Python 			| Python is an interpreted high-level general-purpose programming language.
+| Android			| Android is a mobile operating system which is based on a derived Linux kernel.  [22] | 
+| Python 			| Python is an interpreted high-level general-purpose programming language. [23]
 | Firebase Database		| The Firebase Realtime Database is a cloud-hosted NoSQL database that lets you store and sync data between your users in real time.|
 | HTML | The HyperText Markup Language (HTML) is the standard markup language for documents designed to be displayed in a web browser. It can be assisted by technologies such as CSS and JavaScript.|
 | CSS  |  Cascading Style Sheets (CSS) is a style sheet language used for describing the presentation of a document written in a markup language such as HTML. |
 | JavaScript		| JavaScript is a dynamic programming language that is widely used in web browsers. |
-| React Native			| React Native is an open-source UI software framework created by Meta Platforms, Inc. |
+| React Native			| React Native is an open-source UI software framework created by Meta Platforms, Inc. [24]|
 
 
 
