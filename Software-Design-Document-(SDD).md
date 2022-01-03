@@ -125,6 +125,10 @@ When you click the profile icon in the upper right, you will come to your profil
 Each game will have its own page. Information about the game, comments and used rates can be seen here. <br>
 ![Game Profile Page](https://media.discordapp.net/attachments/895701374162051086/926131164853444658/unknown.png?width=535&height=675)
 
+# 4. References
+[1] Wikipedia: Android (operating system),(2021, Dec 6). https://en.wikipedia.org/wiki/Android_(operating_system)<br>
+[2] Wikipedia: Python (programming language),(2021, Dec 7). https://en.wikipedia.org/wiki/Python_(programming_language)<br>
+[23] Wikipedia: React Native,(2021, Nov 15). https://en.wikipedia.org/wiki/React_Native
 
 
 
