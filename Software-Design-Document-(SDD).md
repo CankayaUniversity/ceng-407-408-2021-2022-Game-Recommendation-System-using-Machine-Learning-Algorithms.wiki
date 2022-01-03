@@ -61,6 +61,10 @@ Application Server: An application server is used to keep the selections made fo
 
 Database Server: The data or backend layer of a web application is the database server, which handles system data and transports data to and from the system database.
 
+## 2.6 Sequence Diagram
+![RegLogin](https://cdn.discordapp.com/attachments/895701374162051086/927649999578333214/unknown.png)
+![HomePage](https://cdn.discordapp.com/attachments/895701374162051086/927650046843969536/unknown.png)
+![ItemPage](https://cdn.discordapp.com/attachments/895701374162051086/927650119938088980/unknown.png)
 
 # 3. User Interface
 ## 3.1 Register Page
