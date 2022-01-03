@@ -14,12 +14,12 @@ The purpose of this project is to suggest games using certain algorithms based o
 | User				| The person using and interacting with the system. | 
 | AI				| Artificial Intelligence | 
 | ML				| Machine Learning |
-| Android			| Android is a mobile operating system which is based on a derived Linux kernel. [16] | 
-| Python 			| Python is an interpreted high-level general-purpose programming language.[17]
+| Android			| Android is a mobile operating system which is based on a derived Linux kernel. [1] | 
+| Python 			| Python is an interpreted high-level general-purpose programming language.[2]
 | Firebase Database		| The Firebase Realtime Database is a cloud-hosted NoSQL database that lets you store and sync data between your users in real time.| 
-| React Native			| React Native is an open-source UI software framework created by Meta Platforms, Inc.[18] |
+| React Native			| React Native is an open-source UI software framework created by Meta Platforms, Inc.[3] |
 | GUI				| Graphical User Interface | 
-| API				| API is an interface that utilizes communication between two clients			[19] | 
+| API				| API is an interface that utilizes communication between two clients			[4] | 
 
 ## 1.4 Overview of the Document
 This document is prepared in accordance with the IEEE Std 1016-2009 [5], IEEE Recommended Practice for Software Requirements Specifications [6]. This document has three main headings. The first main topic is Introduction. The introduction simply explains the main purpose of this project in general. The second main title is the Overall Description. This section considers the determining factors that influence requirements. The third part is Requirements Specification, it contains all the requirements of the system, design constraints etc.
