@@ -12,8 +12,7 @@ Bu projenin amacı, daha önce beğendiği oyunlardan veya mevcut kullanıcıyla
 
 
 # 2.Introduction
-Recommendation systems are algorithms that aim to suggest relevant items to users (games, movies, text to read, products to buy, etc.).[1] Recommender systems are a crucial feature in our world, as users are often overwhelmed by choice and need help finding what they're looking for. Recommender systems use related items user chose and other users history to give a good recommendation. In this case, it is going to find many game users might like, by checking users with similar interests and tastes. Our goal is to make it as perfect as it can be. 
-Recommender systems are one of the most used applications of machine learning technologies. Machine learning uses both user data and item data to build a sample dataset. By using this dataset, we train the methods we use to make a prediction. Machine learning algorithms in recommender systems are classified into three categories - content-based and collaborative filtering methods, but modern recommenders combine both approaches and this is called hybrid. 
+Recommendation systems are algorithms that aim to suggest relevant items to users (games, movies, text to read, products to buy, etc.).[1] Recommendation systems are used a lot as users search for games similar to games they have played before.Recommender systems use related items user chose and other users history to give a good recommendation. In this case, it is going to find many game users might like, by checking users with similar interests and tastes. Our goal is to make it as perfect as it can be. Recommender systems are one of the most used applications of machine learning technologies. Machine learning uses both user data and item data to build a sample dataset. By using this dataset, we train the methods we use to make a prediction. In recommender systems, machine learning algorithms are divided into three categories: content-based, collaborative filtering, and hybrid. Modern recommenders integrate both approaches, which is referred to as hybrid.
 
 
 ![img2](https://cdn.builtin.com/sites/www.builtin.com/files/styles/ckeditor_optimize/public/inline-images/national/Recommender%2520Function.png)
@@ -21,40 +20,39 @@ Recommender systems are one of the most used applications of machine learning te
 
 
 ## Content-based Filtering
-Content-based approaches use additional information about users such as age, gender, location, etc. When a game is chosen by the user, with information such as age and gender, we can recommend another user with similar information, the same game. Another model is using keywords of the game, such as its title, tags, description, etc. We can make many models using the informations we have about users. With these models, we can make new suggestions for a user. In content-based filtering, recommendations are specific to each user. It is therefore scalable to a large user base. Such recommendations are often found under the "Similar products" or "Recommended items" tags. [3]  As a result many websites ask you to indicate your date of birth, gender etc when registering, this is because you need to provide more data for their system to make better predictions.
-	Limitation: The recommendation will be limited to what users liked, watched, interacted with before. It doesn't give users a chance to explore a new area they’ve never been to before. Also, all users who like item X will receive the same recommendation set. [4]
+Content-based approaches use additional information about users such as age, gender, location, etc. When a game is chosen by the user, with information such as age and gender, we can recommend another user with similar information, the same game. Another model is using keywords of the game, such as its title, tags, description, etc. We can make many models using the informations we have about users. With these models, we can make new suggestions for a user. In content-based filtering, recommendations are specific to each user. As a result, it can handle a huge number of users. Similar products" or "Recommended items" tags are frequently used to provide such recommendations. [3] As a result, many websites require you to supply more information upon registering, such as your date of birth, gender, and so on, in order for their algorithm to make better predictions. Limitation: Recommendations will only include items that users have already liked, watched, or interacted with. It does not allow visitors to explore a new location they have never visited before. In addition, all users who like item X will get the same set of recommendations. [4]
 
 
 
 
 
 ## Collaborative Filtering 
-Collaborative filtering is a technique used by recommendation systems. Collaborative filtering is a method of making predictions about the user's interests using the preferences made. For example, if users A and B have played a game and liked it, the system will also recommend the game that user A has played to user B.[5] 
-Thus, the input to a collaborative filtering system will be all historical data of user interactions with target items. This data is typically stored in a matrix where the rows are the users, and the columns are the items.[6]
-There are 2 types of Collaborative Filtering Systems :
+Recommendation systems use a process called collaborative filtering. Collaborative filtering is a technique for predicting a user's interests based on their choices. For example, if users A and B have played a game and liked it, the system will also recommend the game that user A has played to user B. [5] As an outcome, all previous data of user interactions with target objects will be input to a collaborative filtering system. This data is commonly stored as a matrix, with rows indicating users and columns indicating items. [6] There are two types of collaborative filtering systems:
+
 
 ### _User-Based Collaborative Filtering:_
-This technique is personalized, special to every user. 
-User-Based Collaborative Filtering is a technique used to predict games a user might like based on whether they are liked or disliked by other users of similar taste. [7]
+This technique is unique to each individual user. User-Based Collaborative Filtering is a strategy for predicting which games a user would enjoy based on whether or not other users with similar tastes have liked or disliked them. [7]
 
 ### _Item Based Collaborative Filtering:_
-Item-item collaborative filtering is a type of recommendation method that suggests a similar product that the user previously liked. It was developed by Amazon in 1998 and plays a huge role in Amazon's success. [8]
+Item-item collaborative filtering is a type of recommendation method that suggests a similar product that the user previously liked. It was developed by Amazon in 1998 and plays a huge role in Amazon's success.[8]
 
 
 ![gif1](https://miro.medium.com/max/623/1*hQAQ8s0-mHefYH83uDanGA.gif)
 [6]
 
- Since we have to make user-item interaction, we can describe it in 2 way. Explicit and implicit way.
+Since we have to make user-item interaction, we can describe it in 2 way. Explicit and implicit way.
+
  
-* With explicit rating, we ask user to rate items based on their likings. We can understand users satisfaction directly for a specific item. For example we can ask user to rate a game, ranging from 1-5 scale, user’s score would give us the data we can use on recommending  other items to the same user as well as other users.
+* With explicit rating, we ask user to rate items based on their likings. We can understand users satisfaction directly for a specific item. For example we can ask user to rate a game, ranging from 1-5 scale, user’s score would give us the data we can use on recommending other items to the same user as well as other users
  
 * The implicit rating is gathering the data from the user indirectly from users behaviour. For example a user can play a game for 10 minutes or 100 hours. We can see how much the user liked the product indirectly.
  
 ## Hybrid Recommendation Systems
 Hybrid approaches can be enforced in several ways, for illustration by making content-based filtering and collaborative filtering independently and combining them, or by combining approaches into a single model, etc.[9] Almost all modern recommendation system implementations are hybrid.
 
+
 ## Popularity Based Recommendation Systems
-This type of recommendation system is using popularity as ranking what to recommend to users. It helps users to find what other combined users liked. It is a popular and trending type of working recommendation system. These systems recommend the most popular product, game, music, movie among users.
+This type of recommendation system is using popularity as ranking what to recommend to users. It helps users to find what other combined users liked. It is a popular and trending type of working recommendation system. These systems recommend the most popular product, game, music, movie among users
 
 
 ![img3](https://miro.medium.com/max/646/1*7v-Ha1BOzh2r2y_96WceIg.png)[4]
@@ -65,8 +63,7 @@ If the user is newly registered, Trends can help new users to recommend a produc
 
 ### _Demerits of Popularity Based Recommendation System_
 
-It is not personalized.
-The system recommends the same type of products to each user based only on popularity.
+It is not personalized. The system recommends the same type of products to each user based only on popularity.
 
 Example:
 
@@ -78,8 +75,7 @@ YouTube: Trending videos.
 
 ## Classification Model
 
-It predicts whether the user will like the product or not. To do this, it uses both product attributes and the user's information.
-If the user likes the product, the output will be 1 and if not, the output will be 0. [10]
+It predicts whether the user will like the product or not. To do this, it uses both product attributes and the user's information. If the user likes the product, the output will be 1 and if not, the output will be 0. [10]
 
 
 ![img4](https://lh5.googleusercontent.com/wmtNzUSleodzwLUW3DpovgBmqgEH0MEPED-kWOxFo66rj53Fm2jPB3g4M1Bavn3qZLGha4yyrQkHaFsg9IkYMlD8e3Q-pZ0_thBshF41LhOdeomzOuje0tHuLrPCKEv_d7cPUXLF) [10]
@@ -87,7 +83,8 @@ If the user likes the product, the output will be 1 and if not, the output will 
 
 ## Knowledge-based Recommender Systems
 
-This kind of recommendation system with machine learning extracts a company’s domain knowledge that is governed by ‘if-this-then-that’ rules. The USP of a knowledge-based recommendation system is that it can be constantly improved not by the user’s history but its interaction with the system. This can happen through the underlying ‘critique method’ that enables users to assign feedback to recommendations for improving search results. 
+This type of machine learning-based recommendation system extracts a company's domain knowledge, which is guided by 'if-this-then-that' principles. A knowledgebased recommendation system's USP is that it can be constantly enhanced by the user's engagement with the system rather than by the user's past. This is possible 
+thanks to the underlying 'critique technique,' which allows users to give input on recommendations in order to improve search results. 
 
 
 ![img5](https://artificialintelligence.oodles.io/wp-content/uploads/2020/08/AI-recommendations-knowledge-based-700x308.png) [3]
@@ -102,15 +99,16 @@ Netflix’s Recommendation System is one of the biggest successes in the history
 Steam’s recommendation system is based on the user's history of chosen games. The idea of choosing this method is more like giving equal opportunities to the companies with less popularity. Steam is now the most used game store in the whole world. Because non-popular companies will have more chances to advertise their games.[12]
 
 ## IMDb’s Recommendation System
-When we rate a TV show or movie on IMDb it recommends other shows or movies based on important details like cast, genre, sub-genre, plot and summary.
+IMDb recommends additional series or movies based on essential details like actors, genre, sub-genre, narrative, and description when we grade a TV show or movie.
 
 ![img6](https://cdn.builtin.com/sites/www.builtin.com/files/styles/ckeditor_optimize/public/inline-images/national/recommendation-system-machine-learning-imdb.png)
 [2]
 
-As we can see above, I was recommended to rate Frozen Planet because I've watched David Attenborough’s wildlife documentary series. In this case, IMDb suggested this to me based on the cast of the series.
+Because I've seen David Attenborough's nature documentary series, I was recommended to rate Frozen Planet, as you can see above. In this situation, IMDb recommended it to me based on the show's cast.
+
 
 ## Amazon’s Recommendation System
-Item-item collaborative filtering, or item-based, or item-to-item, is a form of collaborative filtering for recommender system based on the similarity between items calculated using people's ratings of those items. Item-item collaborative filtering was invented and used by in 1998.[13]
+Item-item collaborative filtering, also known as item-based or item-to-item collaborative filtering, is a type of collaborative filtering for recommender systems that is based on the similarity of items as determined by people's ratings. In 1998, created and deployed item-by-item collaborative filtering.[13]
 
 ![img7](https://artificialintelligence.oodles.io/wp-content/uploads/2020/08/content-based-recommendations.jpg)[14]
 
@@ -121,9 +119,9 @@ Item-item collaborative filtering, or item-based, or item-to-item, is a form of 
 
 ## Python Libraries
 A number of Python libraries are available that are specifically created for recommendation purposes. Here are the most popular ones:
-* Surprise: A Python scikit building and analyzing recommender systems.
-* Implicit: Fast Python Collaborative Filtering for Implicit Datasets.
-* LightFM: Python implementation of a number of popular recommendation algorithms for both implicit and explicit feedback.
+* LightFM: For both implicit and explicit feedback, Python implements a variety of popular recommendation algorithms
+* Surprise: Scikit building in Python for analyzing recommendation systems.
+* Implicit: Fast Python Implicit Datasets by Collaborative Filtering
 * pyspark.mlib.recommendation: Apache Spark’s Machine Learning API.[15]
 
 
