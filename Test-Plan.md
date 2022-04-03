@@ -130,6 +130,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | Setup |Register page should be accessible.|  
 |  Procedure |Click on the Register Page.  
 | Cleanup|Logout |
+
 <br> <br>
 | | |
 | -- | -- |
@@ -155,6 +156,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 |Setup	|Register page should be accessible.
 |Procedure	|Click on the Register Page. <br> Enter a non-existing username <br> Enter a non-existing email  <br> Enter a invalid password <br> Press Register button. 
 |Cleanup	|Refresh|
+
 <br> <br>
 | | |
 | -- | -- |
@@ -167,6 +169,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 |Setup	|Register page should be accessible.
 |Procedure	|Click on the Register Page. <br> Enter an existing username <br> Enter a non-existing email  <br> Enter a valid password <br> Press Register button. 
 |Cleanup	|Refresh|
+
 <br> <br>
 | | |
 | -- | -- |
@@ -193,6 +196,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 |Setup	|Register page should be accessible.
 |Procedure	|Click on the Register Page. <br> Enter a non-existing username <br> Enter a existing email  <br>Enter a valid password <br> Press Register button. 
 |Cleanup	|Refresh|
+
 <br> <br>
 | | |
 | -- | -- |
@@ -205,6 +209,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 |Setup	|Register page should be accessible.
 |Procedure	|Click on the Register Page. <br> Enter a non-existing username <br> Enter a existing email  <br>Enter a invalid password <br> Press Register button. 
 |Cleanup	|Refresh|
+
 <br> <br>
 | | |
 | -- | -- |
@@ -217,6 +222,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 |Setup	|Register page should be accessible.
 |Procedure	|Click on the Register Page. <br> Enter an existing username <br> Enter a existing email <br> Enter a valid password <br> Press Register button. 
 |Cleanup	|Refresh|
+
 <br> <br>
 | | |
 | -- | -- |
@@ -242,6 +248,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 |Setup	|Register page should be accessible.
 |Procedure	|Click on the Register Page. <br> Leave the blank all the fields <br> Press Register button. 
 |Cleanup	|Refresh|
+
 <br> <br>
 | | |
 | -- | -- |
@@ -254,6 +261,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 |Setup	|Login page should be accessible.
 |Procedure	|Click on the Login Page.  
 |Cleanup	|Logout |
+
 <br> <br>
 | | |
 | -- | -- |
@@ -266,6 +274,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 |Setup	|Login page should be accessible.
 |Procedure	|Click on the Login Page. <br> Enter an existing username <br> Enter a invalid password <br> Press Login button. 
 |Cleanup	|Refresh|
+
 <br> <br>
 | | |
 | -- | -- |
@@ -278,6 +287,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 |Setup	|Login page should be accessible.
 |Procedure	|Click on the Login Page. <br> Enter a non-existing username <br> Enter a invalid password <br> Press Login button. 
 |Cleanup	|Refresh|
+
 <br> <br>
 | | |
 | -- | -- |
@@ -290,6 +300,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 |Setup	|Login page should be accessible.
 |Procedure	|Click on the Login Page. <br> Enter an existing username <br> Enter a valid password <br> Press Login button. 
 |Cleanup	|Refresh|
+
 <br> <br>
 | | |
 | -- | -- |
@@ -315,6 +326,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 |Setup	|Search button should be accessible.
 |Procedure	|Click on the Search Button. <br> Enter an existing game name<br>  Press Search button. 
 |Cleanup	|Logout|
+
 <br> <br>
 | | |
 | -- | -- |
@@ -327,6 +339,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 |Setup	|Search button should be accessible.
 |Procedure	|Click on the Search Button. <br> Enter a non-existing game name<br>  Press Search button. 
 |Cleanup	|Logout|
+
 <br> <br>
 | | |
 | -- | -- |
@@ -339,6 +352,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 |Setup	|Search button should be accessible.
 |Procedure	|Click on the Search Button. <br> Enter an existing game tag<br>  Press Search button. 
 |Cleanup	|Logout|
+
 <br> <br>
 | | |
 | -- | -- |
@@ -364,6 +378,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 |Setup	|Get Recommendation button should be accessible.
 |Procedure	|Click on the Get Recommendation Button. 
 |Cleanup	|Logout|
+
 <br> <br>
 | | |
 | -- | -- |
@@ -376,6 +391,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 |Setup	|Rate Games button should be accessible.
 |Procedure	|Click on the Rate Games. <br> Rate the games. <br> Click save button.
 |Cleanup	|Logout|
+
 <br> <br>
 | | |
 | -- | -- |
@@ -388,6 +404,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 |Setup	|Rate Games button should be accessible.
 |Procedure	|Click on the Rate Games. <br> Leave the rate area empty. <br> Click save button.
 |Cleanup	|Logout|
+
 <br> <br>
 | | |
 | -- | -- |
@@ -400,6 +417,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 |Setup	|Profile  button should be accessible.
 |Procedure	|Click on the Profile button. 
 |Cleanup	|Logout|
+
 <br> <br>
 | | |
 | -- | -- |
@@ -412,6 +430,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 |Setup	|Delete button should be accessible.
 |Procedure	|Click on the game profile <br> Click on the Delete button. 
 |Cleanup	|Refresh|
+
 <br> <br>
 | | |
 | -- | -- |
@@ -424,6 +443,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 |Setup	|Add button should be accessible.
 |Procedure	|Click on the Add games button. <br> Add game's information. 
 |Cleanup	|Refresh|
+
 <br> <br>
 | | |
 | -- | -- |
@@ -436,6 +456,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 |Setup	|Edit Liked Games button should be accessible.
 |Procedure	|Click on the Edit Liked Games button.
 |Cleanup	|Refresh|
+
 <br> <br>
 | | |
 | -- | -- |
@@ -448,6 +469,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 |Setup	|Edit Liked Games button should be accessible.
 |Procedure	|Click on the Edit Liked Games button. <br> Change the liked games. <br> Save changes. 
 |Cleanup	|Refresh|
+
 <br> <br>
 | | |
 | -- | -- |
