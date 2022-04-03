@@ -81,7 +81,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 ## 6.4 Get Recommendation Button (REC.BTN)
 |TC ID | Requirements | Priority | Scenario|
 | -- | -- | -- | -- |
-|REC.BTN.01	|3.2.17	|H	|Select 'Get Recommendation' button and there will open login page.
+|REC.BTN.01	|3.2.17	|H	|Select 'Get Recommendation' button and there will open this page.
 
 ## 6.5 Rate the Games (RATE.GMS)
 |TC ID | Requirements | Priority | Scenario|
@@ -92,7 +92,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 ## 6.6 Profile Button (PRFL.BTN)
 |TC ID | Requirements | Priority | Scenario|
 | -- | -- | -- | -- |
-|PRFL.BTN.01	|3.2.4	|M	|Select 'Profile' button and there will open login page.
+|PRFL.BTN.01	|3.2.4	|M	|Select 'Profile' button and there will open this page.
 
 ## 6.7 Delete Games (DLT.GMS)
 |TC ID | Requirements | Priority | Scenario|
@@ -118,6 +118,362 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 |EDIT.TAGS.01	|3.2.12	|M	|Change the liked tags.
 
 # 7. Detailed Test Cases
+
+| | |
+| -- | -- |
+|TC ID | REG.BTN.01|
+|Purpose |'Register' button and there will open register page 
+| Requirements |3.2.6 |
+ | Priority |High  |
+| Estimated Time Needed |Less than 1 minute  |
+| Dependency | Register page should be displayed|  
+| Setup |Register page should be accessible.|  
+|  Procedure |Click on the Register Page.  
+| Cleanup|Logout |
+
+| | |
+| -- | -- |
+|TC ID | REG.BTN.02|
+|Purpose	|Enter non-existing username and non-existing email with valid password.
+|Requirements	|3.2.6
+|Priority	|High
+|Estimated Time Needed	|Less than 1 minute
+|Dependency	|Register page should be displayed
+|Setup	|Register page should be accessible.
+|Procedure	|Click on the Register Page. <br> Enter a non-existing username <br> Enter a non-existing email  <br> Enter a valid password <br> Press Register button. 
+|Cleanup	|Refresh|
+
+
+| | |
+| -- | -- |
+|TC ID | REG.BTN.03|
+|Purpose	|Enter non-existing username and non-existing email with invalid password.
+|Requirements	|3.2.6
+|Priority	|High
+|Estimated Time Needed	|Less than 1 minute
+|Dependency	|Register page should be displayed
+|Setup	|Register page should be accessible.
+|Procedure	|Click on the Register Page. <br> Enter a non-existing username <br> Enter a non-existing email  <br> Enter a invalid password <br> Press Register button. 
+|Cleanup	|Refresh|
+
+| | |
+| -- | -- |
+|TC ID | REG.BTN.04|
+|Purpose	|Enter existing username and non-existing email with valid password.
+|Requirements	|3.2.6
+|Priority	|High
+|Estimated Time Needed	|Less than 1 minute
+|Dependency	|Register page should be displayed
+|Setup	|Register page should be accessible.
+|Procedure	|Click on the Register Page. <br> Enter an existing username <br> Enter a non-existing email  <br> Enter a valid password <br> Press Register button. 
+|Cleanup	|Refresh|
+
+| | |
+| -- | -- |
+|TC ID | REG.BTN.05|
+|Purpose	|Enter existing username and non-existing email with invalid password.
+|Requirements	|3.2.6
+|Priority	|High
+|Estimated Time Needed	|Less than 1 minute
+|Dependency	|Register page should be displayed
+|Setup	|Register page should be accessible.
+|Procedure	|Click on the Register Page. <br> Enter an existing username <br> Enter a non-existing email  <br> Enter a invalid password <br> Press Register button. 
+|Cleanup	|Refresh|
+
+
+
+| | |
+| -- | -- |
+|TC ID | REG.BTN.06|
+|Purpose	|Enter non-existing username and existing email with valid password.
+|Requirements	|3.2.6
+|Priority	|High
+|Estimated Time Needed	|Less than 1 minute
+|Dependency	|Register page should be displayed
+|Setup	|Register page should be accessible.
+|Procedure	|Click on the Register Page. <br> Enter a non-existing username <br> Enter a existing email  <br>Enter a valid password <br> Press Register button. 
+|Cleanup	|Refresh|
+
+| | |
+| -- | -- |
+|TC ID | REG.BTN.07|
+|Purpose	|Enter non-existing username and existing email with invalid password.
+|Requirements	|3.2.6
+|Priority	|High
+|Estimated Time Needed	|Less than 1 minute
+|Dependency	|Register page should be displayed
+|Setup	|Register page should be accessible.
+|Procedure	|Click on the Register Page. <br> Enter a non-existing username <br> Enter a existing email  <br>Enter a invalid password <br> Press Register button. 
+|Cleanup	|Refresh|
+
+| | |
+| -- | -- |
+|TC ID | REG.BTN.08|
+|Purpose	|Enter existing username and existing email with valid password.
+|Requirements	|3.2.6
+|Priority	|High
+|Estimated Time Needed	|Less than 1 minute
+|Dependency	|Register page should be displayed
+|Setup	|Register page should be accessible.
+|Procedure	|Click on the Register Page. <br> Enter an existing username <br> Enter a existing email <br> Enter a valid password <br> Press Register button. 
+|Cleanup	|Refresh|
+
+| | |
+| -- | -- |
+|TC ID | REG.BTN.09|
+|Purpose	|Enter existing username and existing email with invalid password.
+|Requirements	|3.2.6
+|Priority	|High
+|Estimated Time Needed	|Less than 1 minute
+|Dependency	|Register page should be displayed
+|Setup	|Register page should be accessible.
+|Procedure	|Click on the Register Page. <br> Enter an existing username <br> Enter a existing email <br> Enter a invalid password <br> Press Register button. 
+|Cleanup	|Refresh|
+
+
+| | |
+| -- | -- |
+|TC ID | REG.BTN.10|
+|Purpose	|Leave the username or email or password fields blank.
+|Requirements	|3.2.6
+|Priority	|High
+|Estimated Time Needed	|Less than 1 minute
+|Dependency	|Register page should be displayed
+|Setup	|Register page should be accessible.
+|Procedure	|Click on the Register Page. <br> Leave the blank all the fields <br> Press Register button. 
+|Cleanup	|Refresh|
+
+| | |
+| -- | -- |
+|TC ID | LOG.BTN.01|
+|Purpose	|Select ‘Login’ button and there will open login page.
+|Requirements	|3.2.5
+|Priority	|High
+|Estimated Time Needed	|Less than 1 minute
+|Dependency	|Login page should be displayed.
+|Setup	|Login page should be accessible.
+|Procedure	|Click on the Login Page.  
+|Cleanup	|Logout |
+
+| | |
+| -- | -- |
+|TC ID | LOG.BTN.02|
+|Purpose	|Enter existing username with invalid password.
+|Requirements	|3.2.5
+|Priority	|High
+|Estimated Time Needed	|Less than 1 minute
+|Dependency	|Login page should be displayed.
+|Setup	|Login page should be accessible.
+|Procedure	|Click on the Login Page. <br> Enter an existing username <br> Enter a invalid password <br> Press Login button. 
+|Cleanup	|Refresh|
+
+| | |
+| -- | -- |
+|TC ID | LOG.BTN.03|
+|Purpose	|Enter non-existing username with invalid password.
+|Requirements	|3.2.5
+|Priority	|High
+|Estimated Time Needed	|Less than 1 minute
+|Dependency	|Login page should be displayed.
+|Setup	|Login page should be accessible.
+|Procedure	|Click on the Login Page. <br> Enter a non-existing username <br> Enter a invalid password <br> Press Login button. 
+|Cleanup	|Refresh|
+
+| | |
+| -- | -- |
+|TC ID | LOG.BTN.04|
+|Purpose	|Enter existing username with valid password.
+|Requirements	|3.2.5
+|Priority	|High
+|Estimated Time Needed	|Less than 1 minute
+|Dependency	|Login page should be displayed.
+|Setup	|Login page should be accessible.
+|Procedure	|Click on the Login Page. <br> Enter an existing username <br> Enter a valid password <br> Press Login button. 
+|Cleanup	|Refresh|
+
+| | |
+| -- | -- |
+|TC ID | LOG.BTN.05|
+|Purpose	|Enter non-existing username with valid password.
+|Requirements	|3.2.5
+|Priority	|High
+|Estimated Time Needed	|Less than 1 minute
+|Dependency	|Login page should be displayed.
+|Setup	|Login page should be accessible.
+|Procedure	|Click on the Login Page. <br> Enter a non-existing username <br> Enter a valid password <br> Press Login button. 
+|Cleanup	|Refresh|
+
+
+| | |
+| -- | -- |
+|TC ID | SRCH.BTN.01|
+|Purpose	|Search for existing game name.
+|Requirements	|3.2.9
+|Priority	|Medium
+|Estimated Time Needed	|Less than 1 minute
+|Dependency	|Search button should be displayed.
+|Setup	|Search button should be accessible.
+|Procedure	|Click on the Search Button. <br> Enter an existing game name<br>  Press Search button. 
+|Cleanup	|Logout|
+
+| | |
+| -- | -- |
+|TC ID | SRCH.BTN.02|
+|Purpose	|Search for non-existing game name.
+|Requirements	|3.2.9
+|Priority	|Medium
+|Estimated Time Needed	|Less than 1 minute
+|Dependency	|Search button should be displayed.
+|Setup	|Search button should be accessible.
+|Procedure	|Click on the Search Button. <br> Enter a non-existing game name<br>  Press Search button. 
+|Cleanup	|Logout|
+
+| | |
+| -- | -- |
+|TC ID | SRCH.BTN.02|
+|Purpose	|Search for existing game tag.
+|Requirements	|3.2.9
+|Priority	|Medium
+|Estimated Time Needed	|Less than 1 minute
+|Dependency	|Search button should be displayed.
+|Setup	|Search button should be accessible.
+|Procedure	|Click on the Search Button. <br> Enter an existing game tag<br>  Press Search button. 
+|Cleanup	|Logout|
+
+| | |
+| -- | -- |
+|TC ID | SRCH.BTN.02|
+|Purpose	|Search for non-existing game tag.
+|Requirements	|3.2.9
+|Priority	|Medium
+|Estimated Time Needed	|Less than 1 minute
+|Dependency	|Search button should be displayed.
+|Setup	|Search button should be accessible.
+|Procedure	|Click on the Search Button. <br> Enter a non-existing game tag<br>  Press Search button. 
+|Cleanup	|Logout|
+
+
+| | |
+| -- | -- |
+|TC ID | REC.BTN.01|
+|Purpose	|Select 'Get Recommendation' button and there will open this page.
+|Requirements	|3.2.17
+|Priority	|High
+|Estimated Time Needed	|Less than 1 minute
+|Dependency	|Get Recommendation button should be displayed.
+|Setup	|Get Recommendation button should be accessible.
+|Procedure	|Click on the Get Recommendation Button. 
+|Cleanup	|Logout|
+
+| | |
+| -- | -- |
+|TC ID | RATE.GMS.01|
+|Purpose	|Rate the games.
+|Requirements	|3.2.10
+|Priority	|High
+|Estimated Time Needed	|Less than 1 minute
+|Dependency	|Rate Games button should be displayed.
+|Setup	|Rate Games button should be accessible.
+|Procedure	|Click on the Rate Games. <br> Rate the games. <br> Click save button.
+|Cleanup	|Logout|
+
+| | |
+| -- | -- |
+|TC ID | RATE.GMS.02|
+|Purpose	|Leave the rating area empty.
+|Requirements	|3.2.10
+|Priority	|High
+|Estimated Time Needed	|Less than 1 minute
+|Dependency	|Rate Games button should be displayed.
+|Setup	|Rate Games button should be accessible.
+|Procedure	|Click on the Rate Games. <br> Leave the rate area empty. <br> Click save button.
+|Cleanup	|Logout|
+
+| | |
+| -- | -- |
+|TC ID | PRFL.BTN.01|
+|Purpose	|Select 'Profile' button and there will open this page
+|Requirements	|3.2.4
+|Priority	|Medium
+|Estimated Time Needed	|Less than 1 minute
+|Dependency	|Profile button should be displayed.
+|Setup	|Profile  button should be accessible.
+|Procedure	|Click on the Profile button. 
+|Cleanup	|Logout|
+
+| | |
+| -- | -- |
+|TC ID | DLT.GMS.01|
+|Purpose	|Delete existing games.
+|Requirements	|3.2.1
+|Priority	|High
+|Estimated Time Needed	|Less than 1 minute
+|Dependency	|Delete button should be displayed.
+|Setup	|Delete button should be accessible.
+|Procedure	|Click on the game profile <br> Click on the Delete button. 
+|Cleanup	|Refresh|
+
+| | |
+| -- | -- |
+|TC ID | ADD.GMS.01|
+|Purpose	|Delete existing games.
+|Requirements	|3.2.2
+|Priority	|High
+|Estimated Time Needed	|Less than 1 minute
+|Dependency	|Add button should be displayed.
+|Setup	|Add button should be accessible.
+|Procedure	|Click on the Add games button. <br> Add game's information. 
+|Cleanup	|Refresh|
+
+| | |
+| -- | -- |
+|TC ID | EDIT.GMS.01|
+|Purpose	|Select ‘Edit Liked Games’ button and there will open this page.
+|Requirements	|3.2.8
+|Priority	|Medium
+|Estimated Time Needed	|Less than 1 minute
+|Dependency	|Edit Liked Games button should be displayed.
+|Setup	|Edit Liked Games button should be accessible.
+|Procedure	|Click on the Edit Liked Games button.
+|Cleanup	|Refresh|
+
+| | |
+| -- | -- |
+|TC ID | EDIT.GMS.02|
+|Purpose	|Change the liked games.
+|Requirements	|3.2.8
+|Priority	|Medium
+|Estimated Time Needed	|Less than 1 minute
+|Dependency	|Edit Liked Games button should be displayed.
+|Setup	|Edit Liked Games button should be accessible.
+|Procedure	|Click on the Edit Liked Games button. <br> Change the liked games. <br> Save changes. 
+|Cleanup	|Refresh|
+
+| | |
+| -- | -- |
+|TC ID | EDIT.TAGS.01|
+|Purpose	|Select ‘Edit Liked Tags’ button and there will open this page.
+|Requirements	|3.2.12
+|Priority	|Medium
+|Estimated Time Needed	|Less than 1 minute
+|Dependency	|Edit Liked Tags button should be displayed.
+|Setup	|Edit Liked Tags button should be accessible.
+|Procedure	|Click on the Edit Liked Tags button.
+|Cleanup	|Refresh|
+
+| | |
+| -- | -- |
+|TC ID | EDIT.TAGS.02|
+|Purpose	|Change the liked tags.
+|Requirements	|3.2.12
+|Priority	|Medium
+|Estimated Time Needed	|Less than 1 minute
+|Dependency	|Edit Liked Tags button should be displayed.
+|Setup	|Edit Liked Tags button should be accessible.
+|Procedure	|Click on the Edit Liked Tags button. <br> Change the liked Tags. <br> Save changes. 
+|Cleanup	|Refresh|
+
+
 # 8. Test Results
 Test implementations are not yet complete.
 
