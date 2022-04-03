@@ -51,8 +51,8 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 |TC ID | Requirements | Priority | Scenario|
 | -- | -- | -- | -- |
 | REG.BTN.01	| 3.2.6	| H	| Select 'Register' button and there will open register page
-| REG.BTN.02	| 3.2.6	| H	| Enter non-existing username and non- existing email with valid password.
-| REG.BTN.03	| 3.2.6	| H	| Enter non-existing username and non-existing email with valid password.
+| REG.BTN.02	| 3.2.6	| H	| Enter non-existing username and non-existing email with valid password.
+| REG.BTN.03	| 3.2.6	| H	| Enter non-existing username and non-existing email with invalid password.
 | REG.BTN.04	| 3.2.6	| H	| Enter existing username and non-existing email with valid password.
 | REG.BTN.05	| 3.2.6	| H	| Enter existing username and non-existing email with invalid password.
 | REG.BTN.06	| 3.2.6	| H	| Enter non-existing username and existing email with valid password.
