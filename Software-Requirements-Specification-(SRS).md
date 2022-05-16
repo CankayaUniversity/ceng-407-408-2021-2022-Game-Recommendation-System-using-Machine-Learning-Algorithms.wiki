@@ -140,8 +140,7 @@ The user must have an internet connection and an android phone.
 | Summary | Actors choose the games they have played and liked at the first login after registration |
 | Actor |  User |
 | Trigger | After first time login |
-| Precondition | Actors must be connected to the internet. <br> Actors must have an android phone. <br> Actors must download the application. <br> Actors must be registered.
-<br> Actors must login to the system for the first time. |
+| Precondition | Actors must be connected to the internet. <br> Actors must have an android phone. <br> Actors must download the application. <br> Actors must be registered. <br> Actors must login to the system for the first time. |
 | Scenario | The first time screen appears when the actor logs into the system for the first time. <br> Actor sees the names and pictures of many games on the screen. <br> Actor chooses the games he has played before and likes. <br> Clicks the Next button. |
 | Exceptional Situations & Alternative Flow | The actor’s phone may not be connected to the Internet. <br> Actor must check the internet connection. <br> Server could be under maintenance. <br> Actor must restart the application. |
 | Postcondition | Actors redirect to the select tag page. |
