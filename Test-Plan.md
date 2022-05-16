@@ -405,10 +405,6 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 |Procedure	|Click on the Profile button. 
 |Cleanup	|Logout|
 
-<br> <br>
-| | |
-| -- | -- |
-
 
 <br> <br>
 | | |
