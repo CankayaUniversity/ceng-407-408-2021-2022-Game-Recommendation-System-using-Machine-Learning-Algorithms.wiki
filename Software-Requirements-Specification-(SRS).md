@@ -1,6 +1,6 @@
 # 1.INTRODUCTION
 ## 1.1 Purpose 
-The purpose of this project is to design a recommender system that recommends video games to help users to see more similar games to their taste. After the user registers, the system shows the user a few game types and lists the games they may like according to the user's preferences. The user rates the games they played and liked before. In this way, the system can find games that are closest to the user's style. Our main purpose in this document is to explain the requirements and functions of our project. This system is going to be designed as a mobile application. Our mobile application is called ‘RecoSystem’. Our goal is to find users that have drowned to find games. This topic is not just related to game industries, it is a general problem of many industries such as, movies, music, videos, etc.. The system will have core statistics about users and start recommending games. Each user will have a profile of their own where they can rate the recommended games, add a profile picture, and comment on recommended games.
+The purpose of this project is to design a recommender system that recommends video games to help users to see more similar games to their taste. After the user registers, the system shows the user a few game types and lists the games they may like according to the user's preferences. The user rates the games they played and liked before. In this way, the system can find games that are closest to the user's style. Our main purpose in this document is to explain the requirements and functions of our project. This system is going to be designed as a mobile application. Our mobile application is called ‘RecoSystem’. Our goal is to find users that have drowned to find games. This topic is not just related to game industries, it is a general problem of many industries such as, movies, music, videos, etc.. The system will have core statistics about users and start recommending games. Each user will have a profile of their own where they can rate the recommended games, add a profile picture, etc.
 
 ## 1.2 Scope of the Project
 The purpose of this project is to suggest games using certain algorithms based on games that people play and like. This system aims to help improve user interactions with the similar games that they have played before. With this system, the time it takes to get personalized advice will be reduced. With this system we aim to bring the feature to the Android platform in which users can access the application more easily. The project will contain specific Machine Learning algorithms to match the users history of played games. 
@@ -218,23 +218,11 @@ The user must have an internet connection and an android phone.
 
 <br>
 
+
+
 | | |
 | -- | -- |
 | Use Case Number | 10 |
-| Use Case Name | Comment on Games |
-| Summary | Actors can write comments on games |
-| Actor | User |
-| Trigger | Actors click on comment section |
-| Precondition | - |
-| Scenario | Actors click on the game they want to comment. <br> Actors write on the section below the game profile. <br> Actors click Send button to send the comment they wrote. |
-| Exceptional Situations & Alternative Flow | - |
-| Postcondition | Comment is shown on the game profile. |
-
-<br>
-
-| | |
-| -- | -- |
-| Use Case Number | 11 |
 | Use Case Name | Check Recommended Games |
 | Summary | Actors check the recommendation page to see recommended games. |
 | Actor | User |
@@ -248,7 +236,7 @@ The user must have an internet connection and an android phone.
 
 | | |
 | -- | -- |
-| Use Case Number | 12 |
+| Use Case Number | 11 |
 | Use Case Name | Create Model |
 | Summary | System recommendation algorithm creates model |
 | Actor | User, System |
@@ -262,7 +250,7 @@ The user must have an internet connection and an android phone.
 
 | | |
 | -- | -- |
-| Use Case Number | 13 |
+| Use Case Number | 12 |
 | Use Case Name | Update Model |
 | Summary | Every 24 hours System updates model. |
 | Actor | System |
@@ -276,7 +264,7 @@ The user must have an internet connection and an android phone.
 
 | | |
 | -- | -- |
-| Use Case Number | 14 |
+| Use Case Number | 13 |
 | Use Case Name | Get Recommendations |
 | Summary | User views the recommendations. |
 | Actor | User |
