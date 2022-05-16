@@ -41,7 +41,7 @@ RecoSystem uses many technologies and algorithms and combines all in a way that 
 
 ![Activity Diagram](https://media.discordapp.net/attachments/895701374162051086/926143023140708362/unknown.png?width=608&height=676)
 ## 2.4 Class Diagram
-![Class Diagram](https://cdn.discordapp.com/attachments/895701374162051086/926454323330826250/unknown.png)
+![Class Diagram](https://media.discordapp.net/attachments/895701374162051086/975800345764708472/Adsz.png?width=720&height=454)
 
 
 ## 2.5 Architectural Design
