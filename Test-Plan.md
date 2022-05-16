@@ -25,13 +25,9 @@ After users do the necessary steps, they use it to see the games that suit their
 Users can rate their favorite games. This way, the system can offer better recommendations.
 ## 2.6 Profile Button (PRFL.BTN)
 Users enter here to view their profiles.
-## 2.7 Delete Games (DLT.GMS)
-The admin can delete the game when necessary and use it here.
-## 2.8 Add New Games (ADD.GMS)
-Admin uses here to add a new game.
-## 2.9 Edit Liked Games (EDIT.GMS)
+## 2.7 Edit Liked Games (EDIT.GMS)
 Users can change liked games here.
-## 2.10 Edit Liked Tags (EDIT.TAGS)
+## 2.8 Edit Liked Tags (EDIT.TAGS)
 Users can change liked tags here.
 
 # 3. FEATURES NOT TO BE TESTED
@@ -94,24 +90,15 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- | -- | -- |
 |PRFL.BTN.01	|3.2.4	|M	|Select 'Profile' button and there will open this page.
 
-## 6.7 Delete Games (DLT.GMS)
-|TC ID | Requirements | Priority | Scenario|
-| -- | -- | -- | -- |
-|DLT.GMS.01	|3.2.1	|M	|Delete existing games.
 
 
-## 6.8 Add New Games (ADD.GMS)
-|TC ID | Requirements | Priority | Scenario|
-| -- | -- | -- | -- |
-|ADD.GMS.01	|3.2.2	|M	|Add non-existing games.
-
-## 6.9 Edit Liked Games (EDIT.GMS)
+## 6.7 Edit Liked Games (EDIT.GMS)
 |TC ID | Requirements | Priority | Scenario|
 | -- | -- | -- | -- |
 |EDIT.GMS.01	|3.2.8	|M	|Select ‘Edit Liked Games’ button and there will open this page.
 |EDIT.GMS.01	|3.2.8	|M	|Change the liked games.
 
-## 6.10 Edit Liked Tags (EDIT.TAGS)
+## 6.8 Edit Liked Tags (EDIT.TAGS)
 |TC ID | Requirements | Priority | Scenario|
 | -- | -- | -- | -- |
 |EDIT.TAGS.01	|3.2.12	|M	|Select ‘Edit Liked Tags’ button and there will open this page.
@@ -421,28 +408,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 <br> <br>
 | | |
 | -- | -- |
-|TC ID | DLT.GMS.01|
-|Purpose	|Delete existing games.
-|Requirements	|3.2.1
-|Priority	|High
-|Estimated Time Needed	|Less than 1 minute
-|Dependency	|Delete button should be displayed.
-|Setup	|Delete button should be accessible.
-|Procedure	|Click on the game profile <br> Click on the Delete button. 
-|Cleanup	|Refresh|
 
-<br> <br>
-| | |
-| -- | -- |
-|TC ID | ADD.GMS.01|
-|Purpose	|Delete existing games.
-|Requirements	|3.2.2
-|Priority	|High
-|Estimated Time Needed	|Less than 1 minute
-|Dependency	|Add button should be displayed.
-|Setup	|Add button should be accessible.
-|Procedure	|Click on the Add games button. <br> Add game's information. 
-|Cleanup	|Refresh|
 
 <br> <br>
 | | |
