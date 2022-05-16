@@ -46,63 +46,63 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 ## 6.1 Register Button (REG.BTN)
 |TC ID | Requirements | Priority | Scenario|
 | -- | -- | -- | -- |
-| REG.BTN.01	| 3.2.6	| H	| Select 'Register' button and there will open register page
-| REG.BTN.02	| 3.2.6	| H	| Enter non-existing username and non-existing email with valid password.
-| REG.BTN.03	| 3.2.6	| H	| Enter non-existing username and non-existing email with invalid password.
-| REG.BTN.04	| 3.2.6	| H	| Enter existing username and non-existing email with valid password.
-| REG.BTN.05	| 3.2.6	| H	| Enter existing username and non-existing email with invalid password.
-| REG.BTN.06	| 3.2.6	| H	| Enter non-existing username and existing email with valid password.
-| REG.BTN.07	| 3.2.6	| H	| Enter non-existing username and existing email with invalid password.
-| REG.BTN.08	| 3.2.6	| H 	| Enter existing username and existing email with valid password.
-| REG.BTN.09	| 3.2.6	| H	| Enter existing username and existing email with invalid password.
-| REG.BTN.10	| 3.2.6	| H	| Leave the username or email or password fields blank.
+| REG.BTN.01	| 3.2.3	| H	| Select 'Register' button and there will open register page
+| REG.BTN.02	| 3.2.3	| H	| Enter non-existing username and non-existing email with valid password.
+| REG.BTN.03	| 3.2.3	| H	| Enter non-existing username and non-existing email with invalid password.
+| REG.BTN.04	| 3.2.3	| H	| Enter existing username and non-existing email with valid password.
+| REG.BTN.05	| 3.2.3	| H	| Enter existing username and non-existing email with invalid password.
+| REG.BTN.06	| 3.2.3	| H	| Enter non-existing username and existing email with valid password.
+| REG.BTN.07	| 3.2.3	| H	| Enter non-existing username and existing email with invalid password.
+| REG.BTN.08	| 3.2.3	| H 	| Enter existing username and existing email with valid password.
+| REG.BTN.09	| 3.2.3	| H	| Enter existing username and existing email with invalid password.
+| REG.BTN.10	| 3.2.3	| H	| Leave the username or email or password fields blank.
 
 ## 6.2 Login Button (LOG.BTN)
 |TC ID | Requirements | Priority | Scenario|
 | -- | -- | -- | -- |
-|LOG.BTN.01	|3.2.5	|H	|Select ‘Login’ button and there will open login page.
-|LOG.BTN.02	|3.2.5	|H	|Enter existing username with invalid password.
-|LOG.BTN.03	|3.2.5	|H	|Enter non-existing username with invalid password.
-|LOG.BTN.04	|3.2.5	|H	|Enter existing username with valid password.
-|LOG.BTN.05	|3.2.5	|H	|Enter non-existing username with valid password.
+|LOG.BTN.01	|3.2.2	|H	|Select ‘Login’ button and there will open login page.
+|LOG.BTN.02	|3.2.2	|H	|Enter existing username with invalid password.
+|LOG.BTN.03	|3.2.2	|H	|Enter non-existing username with invalid password.
+|LOG.BTN.04	|3.2.2	|H	|Enter existing username with valid password.
+|LOG.BTN.05	|3.2.2	|H	|Enter non-existing username with valid password.
 
 ## 6.3 Search Button (SRCH.BTN)
 |TC ID | Requirements | Priority | Scenario|
 | -- | -- | -- | -- |
-|SRCH.BTN.01	|3.2.9	|M	|Search for existing game name.
-|SRCH.BTN.02	|3.2.9	|M	|Search for non-existing game name.
-|SRCH.BTN.03	|3.2.9	|M	|Search for existing game tag.
-|SRCH.BTN.04	|3.2.9	|M	|Search for non-existing game tag.
+|SRCH.BTN.01	|3.2.6	|M	|Search for existing game name.
+|SRCH.BTN.02	|3.2.6	|M	|Search for non-existing game name.
+|SRCH.BTN.03	|3.2.6	|M	|Search for existing game tag.
+|SRCH.BTN.04	|3.2.6	|M	|Search for non-existing game tag.
 
 ## 6.4 Get Recommendation Button (REC.BTN)
 |TC ID | Requirements | Priority | Scenario|
 | -- | -- | -- | -- |
-|REC.BTN.01	|3.2.17	|H	|Select 'Get Recommendation' button and there will open this page.
+|REC.BTN.01	|3.2.13	|H	|Select 'Get Recommendation' button and there will open this page.
 
 ## 6.5 Rate the Games (RATE.GMS)
 |TC ID | Requirements | Priority | Scenario|
 | -- | -- | -- | -- |
-|RATE.GMS.01	|3.2.10	|H	|Rate the games.
-|RATE.GMS.02	|3.2.10	|H	|Leave the rating area empty.
+|RATE.GMS.01	|3.2.7	|H	|Rate the games.
+|RATE.GMS.02	|3.2.7	|H	|Leave the rating area empty.
 
 ## 6.6 Profile Button (PRFL.BTN)
 |TC ID | Requirements | Priority | Scenario|
 | -- | -- | -- | -- |
-|PRFL.BTN.01	|3.2.4	|M	|Select 'Profile' button and there will open this page.
+|PRFL.BTN.01	|3.2.1	|M	|Select 'Profile' button and there will open this page.
 
 
 
 ## 6.7 Edit Liked Games (EDIT.GMS)
 |TC ID | Requirements | Priority | Scenario|
 | -- | -- | -- | -- |
-|EDIT.GMS.01	|3.2.8	|M	|Select ‘Edit Liked Games’ button and there will open this page.
-|EDIT.GMS.01	|3.2.8	|M	|Change the liked games.
+|EDIT.GMS.01	|3.2.5	|M	|Select ‘Edit Liked Games’ button and there will open this page.
+|EDIT.GMS.01	|3.2.5	|M	|Change the liked games.
 
 ## 6.8 Edit Liked Tags (EDIT.TAGS)
 |TC ID | Requirements | Priority | Scenario|
 | -- | -- | -- | -- |
-|EDIT.TAGS.01	|3.2.12	|M	|Select ‘Edit Liked Tags’ button and there will open this page.
-|EDIT.TAGS.01	|3.2.12	|M	|Change the liked tags.
+|EDIT.TAGS.01	|3.2.9	|M	|Select ‘Edit Liked Tags’ button and there will open this page.
+|EDIT.TAGS.01	|3.2.9	|M	|Change the liked tags.
 
 # 7. Detailed Test Cases
 
