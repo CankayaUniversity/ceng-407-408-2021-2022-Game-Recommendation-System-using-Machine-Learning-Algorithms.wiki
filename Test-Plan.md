@@ -330,7 +330,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 <br> <br>
 | | |
 | -- | -- |
-|TC ID | SRCH.BTN.02|
+|TC ID | SRCH.BTN.03|
 |Purpose	|Search for existing game tag.
 |Requirements	|3.2.9
 |Priority	|Medium
@@ -343,7 +343,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 <br> <br>
 | | |
 | -- | -- |
-|TC ID | SRCH.BTN.02|
+|TC ID | SRCH.BTN.04|
 |Purpose	|Search for non-existing game tag.
 |Requirements	|3.2.9
 |Priority	|Medium
