@@ -45,7 +45,7 @@ RecoSystem uses many technologies and algorithms and combines all in a way that 
 
 
 ## 2.5 Architectural Design
-![Architectural Design](https://media.discordapp.net/attachments/895701374162051086/926437163812417566/Untitled_Diagram.png)
+![Architectural Design](https://media.discordapp.net/attachments/895701374162051086/975801095332978778/Ekran_Alnts.PNG?width=720&height=167)
 
 Application Server: An application server is used to keep the selections made for the recommendation, to keep the application up-to-date, such as the initial registration information.
 
