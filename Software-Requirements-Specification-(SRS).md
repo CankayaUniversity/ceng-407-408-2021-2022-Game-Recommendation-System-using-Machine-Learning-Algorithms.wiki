@@ -55,12 +55,7 @@ RecoSystem is developed with machine learning algorithms to recommend games whic
 * Users can rate the recommended games.
 * Users can navigate through sections like homepage, profile, game profile.
 
-### 2.2.2 Admin 
-* Admins must be familiar with the interface.
-* Admin can add newly released games.
-* Admin can remove/hide offensive comments.
-
-### 2.2.3 System
+### 2.2.2 System
 * System provides model with algorithm.
 * System checks clock.
 
@@ -91,46 +86,8 @@ The user must have an internet connection and an android phone.
 ![Use Case Diagram](https://cdn.discordapp.com/attachments/895701374162051086/918588513857966091/unknown.png)
 
 <br>
-
-|  | |
-| --- | --- | 
-| Use Case Number | 1 |
-| Use case Name|  Delete Games |
-| Summary | Delete games from application |
-| Actor | Admin |
-| Trigger |  Admin clicks on Delete Game button |
-| Precondition | User must be an admin. <br> Admin must have access to the internet. <br> Admin must view the game profile. <br> Admin must click on the Delete Game button. <br> Admin must type “I AM SURE” to ensure it is not a misclick. | 
-| Scenario | Admin searches for the game that will be removed from the search box. <br> Admin selects the game and views the game profile. <br> At the bottom of the page there is a delete game button only available for admins. <br> Admin clicks on the delete game button. <br> Admin types “I AM SURE” via mobile phones keyboard. |
-| Exceptional Situations & Alternative Flow |  Lost connection to the internet. |
-| Postcondition: | Actors can no longer view the game. <br> Actors cannot access the game via the search box. <br> Actors can no longer rate the game. |
-
 <br>
 
-|  | |
-| --- | --- | 
-| Use Case Number | 2 |
-| Use case Name | Add New Games |
-| Summary | Add new game to application |
-| Actor | Admin |
-| Trigger | Admin clicks on Add New Game button |
-| Precondition | User must be an admin. <br> Admin must have access to the internet. <br> Admin must click on the Add New Game button. <br> Admin must type the name of the new game. <br> Admin must type a description of the new game. <br> Admin must choose a tag for the game from the dropdown list. <br> Admin must click on the confirm button. |
-| Scenario: | Admin clicks on the 3 lines at the top left corner of the homepage. <br> Admin enters the new games name. <br> Admin enters new games description <br> Admin can upload an image via mobile phone(not mandatory but advised). <br> Admin clicks on the confirm button. |
-| Exceptional Situations & Alternative Flow | Lost connection to the internet. |
-| Postcondition | Actors can view and rate the game. <br> Actors can access the game via the search box. |
-
-<br>
-
-| | |
-| -- | -- |
-| Use Case Number | 3 |
-| Use case Name | Edit Game Profile |
-| Summary | Edit the existing games profile |
-| Actor | Admin |
-| Trigger | Admin clicks on Edit Profile Button|
-| Precondition | User must be an admin. <br> Admin must have access to the internet. <br> Admin must view the game profile. <br> Admin clicks on Edit profile button <br> Admin can change the game name. <br> Admin can change the game description. <br> Admin can change the tag of the game.|
-| Scenario | Admin searches for the game that will be edited from the search box. <br> Admin selects the game and views the game profile. <br> Admin clicks on the edit profile button. <br> Admin fills the “Name” and “Description” in text format. <br> Admin selects a new tag from the dropdown list. |
-| Exceptional Situations & Alternative Flow | Lost connection to the internet. <br> Lack of the new tag in the system. |
-| Postcondition |  Actors recommendations will be changed.<br> Updated tag will be displayed on the game's profile. |
 
 <br>
 
@@ -139,7 +96,7 @@ The user must have an internet connection and an android phone.
 | Use Case Number | 4 |
 | Use case Name |  Edit Profile |
 | Summary | Edit users profile |
-| Actor | User, Admin |
+| Actor | User |
 | Trigger |  Actor clicks on Edit Profile Button |
 | Precondition | Actors must have access to the internet. <br> Actor must view his/her profile. <br> Actor clicks Edit profile button  <br> Actors can upload a new profile picture. <br> Actors can type a new description for their profile. <br> Actor clicks on the save changes button.
 | Scenario | Actor clicks on the 3 lines from the top left corner. <br> Actor clicks the view profile button. <br> Actor clicks on the edit profile button. <br> Actors can upload a new profile picture. <br> Actors can type a new description for their profile. <br> Actor clicks on the save changes button.
@@ -153,7 +110,7 @@ The user must have an internet connection and an android phone.
 | Use Case Number | 5 |
 | Use Case Name | Login |
 | Summary | User logs in the system.|
-| Actor | Admin, User |
+| Actor | User |
 | Trigger | Login button clicked. |
 | Precondition | Actors must be connected to the internet. <br> Actors must have an android phone.<br> Actors must download the application. <br> Actors must be registered.
 | Scenario | User enters already existing username and password. <br> Click Login button.|       
@@ -167,7 +124,7 @@ The user must have an internet connection and an android phone.
 | Use Case Number | 6 |
 | Use Case Name | Register |
 | Summary | Actor registers to the system |
-| Actor | Admin, User |
+| Actor | User |
 | Trigger | Register button clicked |
 | Precondition | Actors must be connected to the internet. <br> Actors must have an android phone. <br> Actors must download the application. |
 | Scenario | Actors must enter information such as username, age, gender, email, password, and location. <br> The actor must re-enter the password for verification purposes. <br> Email verification link will be sent to the actor. <br> Actor registers to the system after clicking on the link. |
@@ -181,7 +138,7 @@ The user must have an internet connection and an android phone.
 | Use Case Number | 7 |
 | Use Case Name | Choose Liked Games |
 | Summary | Actors choose the games they have played and liked at the first login after registration |
-| Actor |  Admin, User |
+| Actor |  User |
 | Trigger | After first time login |
 | Precondition | Actors must be connected to the internet. <br> Actors must have an android phone. <br> Actors must download the application. <br> Actors must be registered.
 <br> Actors must login to the system for the first time. |
@@ -197,7 +154,7 @@ The user must have an internet connection and an android phone.
 | Use Case Number | 8 |
 | Use Case Name | Edit Liked Games |
 | Summary | Edit the existing liked games |
-| Actor | User, Admin |
+| Actor | User |
 | Trigger | Actors click on the Change Liked Games button on their profile |
 | Precondition | Actors already liked some games on their first login |
 | Scenario | Actors enter their profile. <br> Actors click on Change Liked Games. <br> Actors choose or discard their liked games. <br> They click Save and redirect to their profile page. |
@@ -211,7 +168,7 @@ The user must have an internet connection and an android phone.
 | Use Case Number | 9 |
 | Use Case Name | Search for Games |
 | Summary | Actors write the keywords for the game they are looking for. |
-| Actor | User, Admin |
+| Actor | User |
 | Trigger | Actors click on search bar. |
 | Precondition | Any keyword must be entered before pressing Search button. |
 | Scenario | Actors get into the home page. <br> Actors click on the search bar and write keywords for the game they are looking for and click the Search button. <br> Any games matched with keywords are shown. |
@@ -225,7 +182,7 @@ The user must have an internet connection and an android phone.
 | Use Case Number | 10 |
 | Use Case Name | Rate the Games |
 | Summary | Actors rate the games scaling from 1-5. |
-| Actor | User, Admin |
+| Actor | User |
 | Trigger | Actors click on stars on the game’s profile. |
 | Precondition | - |
 | Scenario | Actors find the game they want to rate. <br> Actors click on the game and enter the game’s profile. <br> Actors choose how many stars they want to give to the game ranging from 1 to 5. <br> Actors click on the star they want to give. |
@@ -239,7 +196,7 @@ The user must have an internet connection and an android phone.
 | Use Case Number | 11 |
 | Use Case Name | Select Tags |
 | Summary | Users select the tags of games that they like. |
-| Actor | User, Admin |
+| Actor | User |
 | Trigger | After the first time login and choosing liked games, actor redirects to this page after clicking Next. |
 | Precondition | - |
 | Scenario | After Actors login for the first time and choose liked games, Actors redirect to this page. <br> Actors can see and search any game on this page and choose the tags that they like. <br> Actors click on the Done button and redirects to the home page. |
@@ -253,7 +210,7 @@ The user must have an internet connection and an android phone.
 | Use Case Number | 12 |
 | Use Case Name | Edit Liked Tags |
 | Summary | Actors change what they liked before |
-| Actor | User, Admin |
+| Actor | User |
 | Trigger | Actors click on the Change Liked Tags button on their profile |
 | Precondition | Actors already liked some tags on their first login |
 | Scenario | Actors enter their profile. <br> Actors click on Change Liked Tags <br> Actors choose or discard their liked tags. <br> They click Save and redirect to their profile page. |
@@ -267,7 +224,7 @@ The user must have an internet connection and an android phone.
 | Use Case Number | 13 |
 | Use Case Name | Comment on Games |
 | Summary | Actors can write comments on games |
-| Actor | User, Admin |
+| Actor | User |
 | Trigger | Actors click on comment section |
 | Precondition | - |
 | Scenario | Actors click on the game they want to comment. <br> Actors write on the section below the game profile. <br> Actors click Send button to send the comment they wrote. |
@@ -281,7 +238,7 @@ The user must have an internet connection and an android phone.
 | Use Case Number | 14 |
 | Use Case Name | Check Recommended Games |
 | Summary | Actors check the recommendation page to see recommended games. |
-| Actor | User, Admin |
+| Actor | User |
 | Trigger | Actors click on the Recommended Games page. |
 | Precondition | Actors chose tags and liked games when they first login. |
 | Scenario | Actors click on the Recommended Games page button from the home page. <br> Actors can see recommended games that algorithm has provided. |
@@ -295,11 +252,11 @@ The user must have an internet connection and an android phone.
 | Use Case Number | 15 |
 | Use Case Name | Create Model |
 | Summary | System recommendation algorithm creates model |
-| Actor | User, Admin, System |
+| Actor | User, System |
 | Trigger | After Actors’s first time login process ends. |
 | Precondition | First time login. |
 | Scenario | Actors first time log in. <br> After Actors chose tags and liked games, algorithm creates model. |
-| Exceptional Stiuations & Alternative Flow | If no user or admin has logged in yet, <br> Algorithm uses raw dataset to create model. |
+| Exceptional Stiuations & Alternative Flow | If no user has logged in yet, <br> Algorithm uses raw dataset to create model. |
 | Postcondition | Model created for recommending games. |
 
 <br>
@@ -323,7 +280,7 @@ The user must have an internet connection and an android phone.
 | Use Case Number | 17 |
 | Use Case Name | Get Recommendations |
 | Summary | User views the recommendations. |
-| Actor | Admin, User |
+| Actor | User |
 | Trigger | View Recommendation Page |
 | Precondition | Actor clicks the recommendation page by button of the home page. |
 | Scenario | Actor logs in to the system. <br> Actor clicks on the recommendation page from the button of the home page. |
