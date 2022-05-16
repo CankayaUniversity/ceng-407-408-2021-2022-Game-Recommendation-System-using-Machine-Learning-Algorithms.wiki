@@ -120,7 +120,7 @@ When you click the profile icon in the upper right, you will come to your profil
 
 ## 3.7 Game Profile Page
 Each game will have its own page. Information about the game, comments and used rates can be seen here. <br>
-![Game Profile Page](https://media.discordapp.net/attachments/895701374162051086/926131164853444658/unknown.png?width=535&height=675)
+![Game Profile Page](https://media.discordapp.net/attachments/918223099181297674/975802195763159110/img.png)
 
 # 4. References
 [1] Wikipedia: Android (operating system),(2021, Dec 6). https://en.wikipedia.org/wiki/Android_(operating_system)<br>
