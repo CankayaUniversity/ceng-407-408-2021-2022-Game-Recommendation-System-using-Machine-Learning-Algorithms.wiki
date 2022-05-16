@@ -110,7 +110,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | REG.BTN.01|
 |Purpose |'Register' button and there will open register page 
-| Requirements |3.2.6 |
+| Requirements |3.2.3 |
  | Priority |High  |
 | Estimated Time Needed |Less than 1 minute  |
 | Dependency | Register page should be displayed|  
@@ -123,7 +123,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | REG.BTN.02|
 |Purpose	|Enter non-existing username and non-existing email with valid password.
-|Requirements	|3.2.6
+|Requirements	|3.2.3
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Register page should be displayed
@@ -136,7 +136,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | REG.BTN.03|
 |Purpose	|Enter non-existing username and non-existing email with invalid password.
-|Requirements	|3.2.6
+|Requirements	|3.2.3
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Register page should be displayed
@@ -149,7 +149,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | REG.BTN.04|
 |Purpose	|Enter existing username and non-existing email with valid password.
-|Requirements	|3.2.6
+|Requirements	|3.2.3
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Register page should be displayed
@@ -162,7 +162,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | REG.BTN.05|
 |Purpose	|Enter existing username and non-existing email with invalid password.
-|Requirements	|3.2.6
+|Requirements	|3.2.3
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Register page should be displayed
@@ -176,7 +176,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | REG.BTN.06|
 |Purpose	|Enter non-existing username and existing email with valid password.
-|Requirements	|3.2.6
+|Requirements	|3.2.3
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Register page should be displayed
@@ -189,7 +189,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | REG.BTN.07|
 |Purpose	|Enter non-existing username and existing email with invalid password.
-|Requirements	|3.2.6
+|Requirements	|3.2.3
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Register page should be displayed
@@ -202,7 +202,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | REG.BTN.08|
 |Purpose	|Enter existing username and existing email with valid password.
-|Requirements	|3.2.6
+|Requirements	|3.2.3
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Register page should be displayed
@@ -215,7 +215,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | REG.BTN.09|
 |Purpose	|Enter existing username and existing email with invalid password.
-|Requirements	|3.2.6
+|Requirements	|3.2.3
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Register page should be displayed
@@ -228,7 +228,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | REG.BTN.10|
 |Purpose	|Leave the username or email or password fields blank.
-|Requirements	|3.2.6
+|Requirements	|3.2.3
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Register page should be displayed
@@ -241,7 +241,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | LOG.BTN.01|
 |Purpose	|Select ‘Login’ button and there will open login page.
-|Requirements	|3.2.5
+|Requirements	|3.2.2
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Login page should be displayed.
@@ -254,7 +254,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | LOG.BTN.02|
 |Purpose	|Enter existing username with invalid password.
-|Requirements	|3.2.5
+|Requirements	|3.2.2
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Login page should be displayed.
@@ -267,7 +267,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | LOG.BTN.03|
 |Purpose	|Enter non-existing username with invalid password.
-|Requirements	|3.2.5
+|Requirements	|3.2.2
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Login page should be displayed.
@@ -280,7 +280,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | LOG.BTN.04|
 |Purpose	|Enter existing username with valid password.
-|Requirements	|3.2.5
+|Requirements	|3.2.2
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Login page should be displayed.
@@ -293,7 +293,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | LOG.BTN.05|
 |Purpose	|Enter non-existing username with valid password.
-|Requirements	|3.2.5
+|Requirements	|3.2.2
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Login page should be displayed.
@@ -306,7 +306,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | SRCH.BTN.01|
 |Purpose	|Search for existing game name.
-|Requirements	|3.2.9
+|Requirements	|3.2.6
 |Priority	|Medium
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Search button should be displayed.
@@ -319,7 +319,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | SRCH.BTN.02|
 |Purpose	|Search for non-existing game name.
-|Requirements	|3.2.9
+|Requirements	|3.2.6
 |Priority	|Medium
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Search button should be displayed.
@@ -332,7 +332,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | SRCH.BTN.03|
 |Purpose	|Search for existing game tag.
-|Requirements	|3.2.9
+|Requirements	|3.2.6
 |Priority	|Medium
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Search button should be displayed.
@@ -345,7 +345,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | SRCH.BTN.04|
 |Purpose	|Search for non-existing game tag.
-|Requirements	|3.2.9
+|Requirements	|3.2.6
 |Priority	|Medium
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Search button should be displayed.
@@ -358,7 +358,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | REC.BTN.01|
 |Purpose	|Select 'Get Recommendation' button and there will open this page.
-|Requirements	|3.2.17
+|Requirements	|3.2.13
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Get Recommendation button should be displayed.
@@ -371,7 +371,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | RATE.GMS.01|
 |Purpose	|Rate the games.
-|Requirements	|3.2.10
+|Requirements	|3.2.7
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Rate Games button should be displayed.
@@ -384,7 +384,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | RATE.GMS.02|
 |Purpose	|Leave the rating area empty.
-|Requirements	|3.2.10
+|Requirements	|3.2.7
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Rate Games button should be displayed.
@@ -397,7 +397,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | PRFL.BTN.01|
 |Purpose	|Select 'Profile' button and there will open this page
-|Requirements	|3.2.4
+|Requirements	|3.2.1
 |Priority	|Medium
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Profile button should be displayed.
@@ -411,7 +411,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | EDIT.GMS.01|
 |Purpose	|Select ‘Edit Liked Games’ button and there will open this page.
-|Requirements	|3.2.8
+|Requirements	|3.2.5
 |Priority	|Medium
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Edit Liked Games button should be displayed.
@@ -424,7 +424,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | EDIT.GMS.02|
 |Purpose	|Change the liked games.
-|Requirements	|3.2.8
+|Requirements	|3.2.5
 |Priority	|Medium
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Edit Liked Games button should be displayed.
@@ -437,7 +437,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | EDIT.TAGS.01|
 |Purpose	|Select ‘Edit Liked Tags’ button and there will open this page.
-|Requirements	|3.2.12
+|Requirements	|3.2.9
 |Priority	|Medium
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Edit Liked Tags button should be displayed.
@@ -450,7 +450,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | EDIT.TAGS.02|
 |Purpose	|Change the liked tags.
-|Requirements	|3.2.12
+|Requirements	|3.2.9
 |Priority	|Medium
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Edit Liked Tags button should be displayed.
