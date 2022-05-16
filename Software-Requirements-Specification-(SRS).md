@@ -98,7 +98,7 @@ The user must have an internet connection and an android phone.
 | Summary | Edit users profile |
 | Actor | User |
 | Trigger |  Actor clicks on Edit Profile Button |
-| Precondition | Actors must have access to the internet. <br> Actor must view his/her profile. <br> Actor clicks Edit profile button  <br> Actors can upload a new profile picture. <br> Actors can type a new description for their profile. <br> Actor clicks on the save changes button.
+| Precondition | Actors must have access to the internet. <br> Actor must view his/her profile. <br> Actor clicks Edit profile button  <br> 
 | Scenario | Actor clicks on the 3 lines from the top left corner. <br> Actor clicks the view profile button. <br> Actor clicks on the edit profile button. <br> Actors can upload a new profile picture. <br> Actors can type a new description for their profile. <br> Actor clicks on the save changes button.
 | Exceptional Situations & Alternative Flow | Lost connection to the internet. |
 | Postcondition | Actors' updated profiles will be displayed |
