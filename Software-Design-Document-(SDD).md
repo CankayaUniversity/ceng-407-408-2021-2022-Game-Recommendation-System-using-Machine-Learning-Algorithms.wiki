@@ -30,7 +30,7 @@ RecoSystem uses many technologies and algorithms and combines all in a way that 
 
 
 ## 2.2 Use Case Diagram
-![Use Case Diagram](https://cdn.discordapp.com/attachments/895701374162051086/918588513857966091/unknown.png)
+![Use Case Diagram](https://media.discordapp.net/attachments/895701374162051086/975799521038704720/unknown.png?width=720&height=485)
 
 
 
