@@ -36,18 +36,8 @@ RecoSystem uses many technologies and algorithms and combines all in a way that 
 
 
 ## 2.3 Activity Diagram
-These Diagrams show how the user interacts with the system and the capabilities of Admin.
-### 2.3.1 Admin Activity Diagram
 
-![Activity Diagram](https://media.discordapp.net/attachments/895701374162051086/926144963539005540/unknown.png)
-
-
-
-
-
-
-
-### 2.3.2 User Activity Diagram
+### 2.3.1 User Activity Diagram
 
 ![Activity Diagram](https://media.discordapp.net/attachments/895701374162051086/926143023140708362/unknown.png?width=608&height=676)
 ## 2.4 Class Diagram
