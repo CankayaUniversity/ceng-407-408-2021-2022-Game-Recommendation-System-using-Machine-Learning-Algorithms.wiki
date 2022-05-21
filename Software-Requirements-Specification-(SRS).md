@@ -32,9 +32,8 @@ This document is prepared in accordance with the IEEE Std 1016-2009 [5], IEEE Re
 RecoSystem is developed with machine learning algorithms to recommend games which will be implemented using Python. It will be designed as a mobile application. The development of the RecoSystem application will be implemented with React Native. For the database Firebase Database will be used.
 	
 * Users register to RecoSystem.
-* User will choose tags that they like to play.
 * RecoSystem will ask users to rate the games on a scale of 1-5 to see if they like the games. 5 means a like, 1 means a dislike at all.
-* RecoSystem will check its data about the games user rates, obtain its tags, checks related games accordingly and, based on the algorithm gets the best results.
+* RecoSystem will check its data about the games user rates, checks related games accordingly and, based on the algorithm gets the best results.
 * RecoSystem will use the Python Pandas Data Analysis Library to check its datasets, and display recommendation algorithm results. 
 * RecoSystem redirects the user to the recommendation page which is the outcome of the algorithm.
 * RecoSystem will also use Popularity-Based Recommendation Systems to show users the TOP10 most liked games to help users what the community is rating best.
@@ -143,7 +142,6 @@ The user must have an internet connection and an android phone.
 | Precondition | Actors must be connected to the internet. <br> Actors must have an android phone. <br> Actors must download the application. <br> Actors must be registered. <br> Actors must login to the system for the first time. |
 | Scenario | The first time screen appears when the actor logs into the system for the first time. <br> Actor sees the names and pictures of many games on the screen. <br> Actor chooses the games he has played before and likes. <br> Clicks the Next button. |
 | Exceptional Situations & Alternative Flow | The actor’s phone may not be connected to the Internet. <br> Actor must check the internet connection. <br> Server could be under maintenance. <br> Actor must restart the application. |
-| Postcondition | Actors redirect to the select tag page. |
 
 
 <br>
@@ -188,46 +186,19 @@ The user must have an internet connection and an android phone.
 | Exceptional Situations & Alternative Flow | If actors are already rated but want to change the rating, they can click on stars again with a different star chosen. |
 | Postcondition | Rating to a game has given ranging from 1 to 5 by Actors. |
 
+
 <br>
+
+
 
 | | |
 | -- | -- |
 | Use Case Number | 8 |
-| Use Case Name | Select Tags |
-| Summary | Users select the tags of games that they like. |
-| Actor | User |
-| Trigger | After the first time login and choosing liked games, actor redirects to this page after clicking Next. |
-| Precondition | - |
-| Scenario | After Actors login for the first time and choose liked games, Actors redirect to this page. <br> Actors can see and search any game on this page and choose the tags that they like. <br> Actors click on the Done button and redirects to the home page. |
-| Exceptional Situations & Alternative Flow | - |
-| Postcondition | Actors can see related games  on home screen according to what they selected from |
-
-<br>
-
-| | |
-| -- | -- |
-| Use Case Number | 9 |
-| Use Case Name | Edit Liked Tags |
-| Summary | Actors change what they liked before |
-| Actor | User |
-| Trigger | Actors click on the Change Liked Tags button on their profile |
-| Precondition | Actors already liked some tags on their first login |
-| Scenario | Actors enter their profile. <br> Actors click on Change Liked Tags <br> Actors choose or discard their liked tags. <br> They click Save and redirect to their profile page. |
-| Exceptional Situations & Alternative Flow | - |
-| Postcondition | Actors change their liked tags. |
-
-<br>
-
-
-
-| | |
-| -- | -- |
-| Use Case Number | 10 |
 | Use Case Name | Check Recommended Games |
 | Summary | Actors check the recommendation page to see recommended games. |
 | Actor | User |
 | Trigger | Actors click on the Recommended Games page. |
-| Precondition | Actors chose tags and liked games when they first login. |
+| Precondition | Actors chose liked games when they first login. |
 | Scenario | Actors click on the Recommended Games page button from the home page. <br> Actors can see recommended games that algorithm has provided. |
 | Exceptional Stiuations & Alternative Flow | - |
 | Postcondition | Actors can see recommended games. |
@@ -236,13 +207,13 @@ The user must have an internet connection and an android phone.
 
 | | |
 | -- | -- |
-| Use Case Number | 11 |
+| Use Case Number | 9 |
 | Use Case Name | Create Model |
 | Summary | System recommendation algorithm creates model |
 | Actor | User, System |
 | Trigger | After Actors’s first time login process ends. |
 | Precondition | First time login. |
-| Scenario | Actors first time log in. <br> After Actors chose tags and liked games, algorithm creates model. |
+| Scenario | Actors first time log in. <br> After Actors chose liked games, algorithm creates model. |
 | Exceptional Stiuations & Alternative Flow | If no user has logged in yet, <br> Algorithm uses raw dataset to create model. |
 | Postcondition | Model created for recommending games. |
 
@@ -250,7 +221,7 @@ The user must have an internet connection and an android phone.
 
 | | |
 | -- | -- |
-| Use Case Number | 12 |
+| Use Case Number | 10 |
 | Use Case Name | Update Model |
 | Summary | Every 24 hours System updates model. |
 | Actor | System |
@@ -264,7 +235,7 @@ The user must have an internet connection and an android phone.
 
 | | |
 | -- | -- |
-| Use Case Number | 13 |
+| Use Case Number | 11 |
 | Use Case Name | Get Recommendations |
 | Summary | User views the recommendations. |
 | Actor | User |
