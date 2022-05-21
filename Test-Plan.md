@@ -27,8 +27,6 @@ Users can rate their favorite games. This way, the system can offer better recom
 Users enter here to view their profiles.
 ## 2.7 Edit Liked Games (EDIT.GMS)
 Users can change liked games here.
-## 2.8 Edit Liked Tags (EDIT.TAGS)
-Users can change liked tags here.
 
 # 3. FEATURES NOT TO BE TESTED
 Performance will not be tested. With this test plan, no loading tests will be applied to the system.
@@ -71,8 +69,6 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- | -- | -- |
 |SRCH.BTN.01	|3.2.6	|M	|Search for existing game name.
 |SRCH.BTN.02	|3.2.6	|M	|Search for non-existing game name.
-|SRCH.BTN.03	|3.2.6	|M	|Search for existing game tag.
-|SRCH.BTN.04	|3.2.6	|M	|Search for non-existing game tag.
 
 ## 6.4 Get Recommendation Button (REC.BTN)
 |TC ID | Requirements | Priority | Scenario|
@@ -98,11 +94,6 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 |EDIT.GMS.01	|3.2.5	|M	|Select ‘Edit Liked Games’ button and there will open this page.
 |EDIT.GMS.01	|3.2.5	|M	|Change the liked games.
 
-## 6.8 Edit Liked Tags (EDIT.TAGS)
-|TC ID | Requirements | Priority | Scenario|
-| -- | -- | -- | -- |
-|EDIT.TAGS.01	|3.2.9	|M	|Select ‘Edit Liked Tags’ button and there will open this page.
-|EDIT.TAGS.01	|3.2.9	|M	|Change the liked tags.
 
 # 7. Detailed Test Cases
 
@@ -327,31 +318,6 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 |Procedure	|Click on the Search Button. <br> Enter a non-existing game name<br>  Press Search button. 
 |Cleanup	|Logout|
 
-<br> <br>
-| | |
-| -- | -- |
-|TC ID | SRCH.BTN.03|
-|Purpose	|Search for existing game tag.
-|Requirements	|3.2.6
-|Priority	|Medium
-|Estimated Time Needed	|Less than 1 minute
-|Dependency	|Search button should be displayed.
-|Setup	|Search button should be accessible.
-|Procedure	|Click on the Search Button. <br> Enter an existing game tag<br>  Press Search button. 
-|Cleanup	|Logout|
-
-<br> <br>
-| | |
-| -- | -- |
-|TC ID | SRCH.BTN.04|
-|Purpose	|Search for non-existing game tag.
-|Requirements	|3.2.6
-|Priority	|Medium
-|Estimated Time Needed	|Less than 1 minute
-|Dependency	|Search button should be displayed.
-|Setup	|Search button should be accessible.
-|Procedure	|Click on the Search Button. <br> Enter a non-existing game tag<br>  Press Search button. 
-|Cleanup	|Logout|
 
 <br> <br>
 | | |
@@ -432,31 +398,6 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 |Procedure	|Click on the Edit Liked Games button. <br> Change the liked games. <br> Save changes. 
 |Cleanup	|Refresh|
 
-<br> <br>
-| | |
-| -- | -- |
-|TC ID | EDIT.TAGS.01|
-|Purpose	|Select ‘Edit Liked Tags’ button and there will open this page.
-|Requirements	|3.2.9
-|Priority	|Medium
-|Estimated Time Needed	|Less than 1 minute
-|Dependency	|Edit Liked Tags button should be displayed.
-|Setup	|Edit Liked Tags button should be accessible.
-|Procedure	|Click on the Edit Liked Tags button.
-|Cleanup	|Refresh|
-
-<br> <br>
-| | |
-| -- | -- |
-|TC ID | EDIT.TAGS.02|
-|Purpose	|Change the liked tags.
-|Requirements	|3.2.9
-|Priority	|Medium
-|Estimated Time Needed	|Less than 1 minute
-|Dependency	|Edit Liked Tags button should be displayed.
-|Setup	|Edit Liked Tags button should be accessible.
-|Procedure	|Click on the Edit Liked Tags button. <br> Change the liked Tags. <br> Save changes. 
-|Cleanup	|Refresh|
 
 
 # 8. Test Results
