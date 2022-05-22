@@ -1,7 +1,7 @@
 ## 1)	Register Page
 Users can register on this page by entering their username, e-mail address, password, age and gender. 
 <br><br>
-![](https://media.discordapp.net/attachments/922156535491231787/977621609638674492/WhatsApp_Image_2022-05-21_at_19.43.35.jpeg?width=316&height=676)
+![](https://media.discordapp.net/attachments/960616398822977537/977821615654051860/495c4709-1f5b-4dc5-b1fa-8c0994849edc.jpg?width=316&height=676)
 
 ## 2)	User Liked Games Page
 After the member enters his/her information for registration, this page opens for him to choose the games he likes before.
