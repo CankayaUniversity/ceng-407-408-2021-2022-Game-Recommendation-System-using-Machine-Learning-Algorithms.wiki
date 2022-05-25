@@ -255,8 +255,7 @@ RecoSystem is designed for the devices Android version 5.1(Lollipop) and above, 
 ### 3.3.2. Usability 
 * Software should be able to let users see images clearly.
 * Software should be able to let users rate
-### 3.3.3. Adaptability 
-There are 2 user types, both can use the application differently.
+
 ## 3.4 Safety Requirement 
 For security reasons, users can not access the database or add new games to the app.The users must choose at least 8 characters long, must include alphanumeric and special characters 
 
