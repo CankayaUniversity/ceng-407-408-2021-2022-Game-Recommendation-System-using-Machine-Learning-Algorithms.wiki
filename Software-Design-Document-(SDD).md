@@ -30,7 +30,7 @@ RecoSystem uses many technologies and algorithms and combines all in a way that 
 
 
 ## 2.2 Use Case Diagram
-![Use Case Diagram](https://media.discordapp.net/attachments/895701374162051086/975799521038704720/unknown.png?width=720&height=485)
+![Use Case Diagram](https://media.discordapp.net/attachments/524985193157885953/979049157245411328/aa.png)
 
 
 
@@ -39,7 +39,7 @@ RecoSystem uses many technologies and algorithms and combines all in a way that 
 
 ### 2.3.1 User Activity Diagram
 
-![Activity Diagram](https://media.discordapp.net/attachments/895701374162051086/926143023140708362/unknown.png?width=608&height=676)
+![Activity Diagram](https://media.discordapp.net/attachments/524985193157885953/979051099745026068/aaa.png)
 ## 2.4 Class Diagram
 ![Class Diagram](https://media.discordapp.net/attachments/895701374162051086/975800345764708472/Adsz.png?width=720&height=454)
 
@@ -66,25 +66,8 @@ Database Server: The data or backend layer of a web application is the database 
 
 
 
-
-## 3.2 User Tag Settings Page
-After registering, this page will appear.<br><br>
-![Select Tag ](https://media.discordapp.net/attachments/895701374162051086/925814218517786644/unknown.png)
-
-
-
-
-
-
-
-
-
-
-
-
-
-## 3.3 User Liked Games Page
-After registering and choosing your favorite game tags, a page appears where you can rate the games you have played and liked before.
+## 3.2 User Liked Games Page
+After choosing your favorite game tags, a page appears where you can rate the games you have played and liked before.
 <br><br>
 ![Liked Games](https://media.discordapp.net/attachments/895701374162051086/925819597427466301/unknown.png?width=543&height=676)
 
@@ -96,13 +79,13 @@ After registering and choosing your favorite game tags, a page appears where you
 
 
 
-## 3.4 Login Page
+## 3.3 Login Page
 ![Login](https://media.discordapp.net/attachments/895701374162051086/925806480618324008/unknown.png)
 
 
 
 
-## 3.5 Home Page
+## 3.4 Home Page
 After logging in, you will be directed to the homepage. On this page, there are recommendations given by the system based on your previous selections. You can also see the 10 most liked games on this page. <br><br>
 ![Home Page](https://media.discordapp.net/attachments/895701374162051086/925826035629559880/unknown.png?width=475&height=676)
 
@@ -110,7 +93,7 @@ After logging in, you will be directed to the homepage. On this page, there are 
 
 
 
-## 3.6 Profile Page
+## 3.5 Profile Page
 When you click the profile icon in the upper right, you will come to your profile page. You can see and change the tags you like from the games you have previously rated. <br><br>
 ![Profile Page](https://media.discordapp.net/attachments/895701374162051086/926128738041749514/unknown.png?width=523&height=676)
 
@@ -118,7 +101,7 @@ When you click the profile icon in the upper right, you will come to your profil
 
 
 
-## 3.7 Game Profile Page
+## 3.6 Game Profile Page
 Each game will have its own page. Information about the game and used rates can be seen here. <br>
 ![Game Profile Page](https://media.discordapp.net/attachments/918223099181297674/975802195763159110/img.png)
 
