@@ -1,12 +1,12 @@
 ## 1)	Register Page
-Users can register on this page by entering their username, e-mail address, password, age and gender. 
+Users can register on this page by entering a valid username, e-mail address, password, age and gender information and clicking the register button. 
 <br><br>
 ![](https://media.discordapp.net/attachments/960616398822977537/977821615654051860/495c4709-1f5b-4dc5-b1fa-8c0994849edc.jpg?width=316&height=676)
 
 ## 2)	User Liked Games Page
-After the member enters his/her information for registration, this page opens for him to choose the games he likes before.
+After the member enters his/her information for registration, this page opens for him to choose the games he likes before. Here, the user can give a rate out of 5 to the games he/she has played before and then press the button at the top to complete this step.
 <br><br>
-![](https://media.discordapp.net/attachments/922156535491231787/977621610276216872/WhatsApp_Image_2022-05-21_at_19.43.35_2.jpeg?width=316&height=676)
+![](https://media.discordapp.net/attachments/524985193157885953/978990137990066207/WhatsApp_Image_2022-05-24_at_22.43.55.jpeg?width=321&height=686)
 ## 3)	Login Page
 If the user is already a member of the site, he will login. They can log in to the system by typing their e-mail and password here.
 <br><br>
