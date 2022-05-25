@@ -1,9 +1,15 @@
 # 1. Introduction
-## 1.1 Overview
+
+## 1.1 Version Control
+Version No | Description of Changes | Date
+-- | -- | --
+1.0 | First Version | April 3, 2022
+
+## 1.2 Overview
 In this test plan, game recommendation system called RecoSystem will be tested. With this test plan, the functional and performance requirements of the system will be tested. Requirements, functions and more details were previously specified in the SRS and SDD documents.
-## 1.2 Scope
+## 1.3 Scope
 This document contains the test plan of the use cases. In this document, we have provided information on how our test criteria will be and how we will apply them.
-## 1.3 Terminology
+## 1.4 Terminology
 | Term 				| Definition |
 | --- | --- |
 |RS	|Recommendation System|
