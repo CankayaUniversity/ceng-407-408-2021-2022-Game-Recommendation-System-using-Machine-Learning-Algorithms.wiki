@@ -12,7 +12,9 @@ If the user is already a member of the site, they will log in. They can login he
 <br><br>
 ![](https://media.discordapp.net/attachments/922156535491231787/977621609345081354/WhatsApp_Image_2022-05-21_at_19.43.35_1.jpeg?width=316&height=676)
 ## 4)	Home Page
-This page will contain the top 10 rated games. In addition, users can search for games thanks to the search bar.
+This page will contain the top 10 rated games. In addition, users can search for games thanks to the search bar. By clicking the Recommendations button, they are directed to the recommendation page.
+<br><br>
+![](https://media.discordapp.net/attachments/524985193157885953/978991757826097182/a7abbe5e-584e-414a-8ab7-d4693a32e79b.jpg?width=317&height=686)
 
 ## 5)	Game Profile Page
 The games have their own pages. Photos of the games, information and necessary information to purchase are available here.
