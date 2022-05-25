@@ -8,7 +8,7 @@ After the member enters his/her information for registration, this page opens fo
 <br><br>
 ![](https://media.discordapp.net/attachments/524985193157885953/978990137990066207/WhatsApp_Image_2022-05-24_at_22.43.55.jpeg?width=321&height=686)
 ## 3)	Login Page
-If the user is already a member of the site, he will login. They can log in to the system by typing their e-mail and password here.
+If the user is already a member of the site, they will log in. They can login here by typing their e-mail and password and pressing the login button. If the user is not a member, they are directed to the register page by clicking the register button.
 <br><br>
 ![](https://media.discordapp.net/attachments/922156535491231787/977621609345081354/WhatsApp_Image_2022-05-21_at_19.43.35_1.jpeg?width=316&height=676)
 ## 4)	Home Page
