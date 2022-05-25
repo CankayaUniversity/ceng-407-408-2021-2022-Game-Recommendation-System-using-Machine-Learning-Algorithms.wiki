@@ -1,1 +1,1 @@
-[Project Report](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-System-using-Machine-Learning-Algorithms/blob/main/ProjectReport.pdf)
+[Project Report](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-System-using-Machine-Learning-Algorithms/blob/main/Project%20Wiki/ProjectReport.pdf)
