@@ -82,7 +82,7 @@ The user must have an internet connection and an android phone.
 
 ## 3.2 Functional Requirements
 
-![Use Case Diagram](https://cdn.discordapp.com/attachments/895701374162051086/918588513857966091/unknown.png)
+![Use Case Diagram](https://media.discordapp.net/attachments/524985193157885953/979049157245411328/aa.png)
 
 <br>
 <br>
