@@ -57,7 +57,7 @@ Database Server: The data or backend layer of a web application is the database 
 ### 2.6.2 Home Page Diagram
 ![HomePage](https://cdn.discordapp.com/attachments/895701374162051086/927650046843969536/unknown.png)
 ### 2.6.3 Game Page Diagram
-![ItemPage](https://cdn.discordapp.com/attachments/895701374162051086/927653630822211594/unknown.png)
+![ItemPage](https://cdn.discordapp.com/attachments/954992778960588862/979450375650299914/unknown.png)
 
 # 3. User Interface
 ## 3.1 Register Page
