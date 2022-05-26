@@ -30,7 +30,7 @@ RecoSystem uses many technologies and algorithms and combines all in a way that 
 
 
 ## 2.2 Use Case Diagram
-![Use Case Diagram](https://media.discordapp.net/attachments/524985193157885953/979049157245411328/aa.png)
+![Use Case Diagram](https://media.discordapp.net/attachments/922156535491231787/979412576779763782/Adsz.png?width=720&height=405)
 
 
 
@@ -93,15 +93,8 @@ After logging in, you will be directed to the homepage. On this page, there are 
 
 
 
-## 3.5 Profile Page
-When you click the profile icon in the upper right, you will come to your profile page. You can see and change the tags you like from the games you have previously rated. <br><br>
-![Profile Page](https://media.discordapp.net/attachments/895701374162051086/926128738041749514/unknown.png?width=523&height=676)
 
-
-
-
-
-## 3.6 Game Profile Page
+## 3.5 Game Profile Page
 Each game will have its own page. Information about the game and used rates can be seen here. <br>
 ![Game Profile Page](https://media.discordapp.net/attachments/918223099181297674/975802195763159110/img.png)
 
