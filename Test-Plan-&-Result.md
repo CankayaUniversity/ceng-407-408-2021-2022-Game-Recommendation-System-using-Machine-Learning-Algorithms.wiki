@@ -371,7 +371,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 
 
 
-# 8. Test Results
+# 8. Individual Test Results
 |TC ID | Requirements | Priority | Result|
 | -- | -- | -- | -- |
 | REG.BTN.01	| 3.2.2	| H	|  Passed
@@ -396,6 +396,13 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 |RATE.GMS.02	|3.2.5	|H	| Passed
 |PRFL.BTN.01	|3.2.4	|M	| Passed
 
+
+# 9. Summary of Test Results
+|Priority | Number of TCs | Executed | Passed|
+| -- | -- | -- | -- |
+| High	| 18	| 18	|  18
+| Medium	| 3	| 3	|  3
+| Total	| 21	| 21	|  21
 
 
 
