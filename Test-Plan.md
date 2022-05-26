@@ -29,10 +29,9 @@ Users use it to find the game they are looking for.
 After users do the necessary steps, they use it to see the games that suit their taste.
 ## 2.5 Rate the Games (RATE.GMS)
 Users can rate their favorite games. This way, the system can offer better recommendations.
-## 2.6 Profile Button (PRFL.BTN)
-Users enter here to view their profiles.
-## 2.7 Edit Liked Games (EDIT.GMS)
-Users can change liked games here.
+## 2.6 Game Profile Button (PRFL.BTN)
+Users enter here to view game profiles.
+
 
 # 3. FEATURES NOT TO BE TESTED
 Performance will not be tested. With this test plan, no loading tests will be applied to the system.
@@ -87,18 +86,10 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 |RATE.GMS.01	|3.2.7	|H	|Rate the games.
 |RATE.GMS.02	|3.2.7	|H	|Leave the rating area empty.
 
-## 6.6 Profile Button (PRFL.BTN)
+## 6.6 Game Profile Button (PRFL.BTN)
 |TC ID | Requirements | Priority | Scenario|
 | -- | -- | -- | -- |
-|PRFL.BTN.01	|3.2.1	|M	|Select 'Profile' button and there will open this page.
-
-
-
-## 6.7 Edit Liked Games (EDIT.GMS)
-|TC ID | Requirements | Priority | Scenario|
-| -- | -- | -- | -- |
-|EDIT.GMS.01	|3.2.5	|M	|Select ‘Edit Liked Games’ button and there will open this page.
-|EDIT.GMS.01	|3.2.5	|M	|Change the liked games.
+|PRFL.BTN.01	|3.2.1	|M	|Select 'Game Profile' button and there will open this page.
 
 
 # 7. Detailed Test Cases
@@ -368,41 +359,15 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | | |
 | -- | -- |
 |TC ID | PRFL.BTN.01|
-|Purpose	|Select 'Profile' button and there will open this page
+|Purpose	|Select 'Game Profile' button and there will open this page
 |Requirements	|3.2.1
 |Priority	|Medium
 |Estimated Time Needed	|Less than 1 minute
-|Dependency	|Profile button should be displayed.
+|Dependency	|Game Profile button should be displayed.
 |Setup	|Profile  button should be accessible.
-|Procedure	|Click on the Profile button. 
+|Procedure	|Click on the Game Profile button. 
 |Cleanup	|Logout|
 
-
-<br> <br>
-| | |
-| -- | -- |
-|TC ID | EDIT.GMS.01|
-|Purpose	|Select ‘Edit Liked Games’ button and there will open this page.
-|Requirements	|3.2.5
-|Priority	|Medium
-|Estimated Time Needed	|Less than 1 minute
-|Dependency	|Edit Liked Games button should be displayed.
-|Setup	|Edit Liked Games button should be accessible.
-|Procedure	|Click on the Edit Liked Games button.
-|Cleanup	|Refresh|
-
-<br> <br>
-| | |
-| -- | -- |
-|TC ID | EDIT.GMS.02|
-|Purpose	|Change the liked games.
-|Requirements	|3.2.5
-|Priority	|Medium
-|Estimated Time Needed	|Less than 1 minute
-|Dependency	|Edit Liked Games button should be displayed.
-|Setup	|Edit Liked Games button should be accessible.
-|Procedure	|Click on the Edit Liked Games button. <br> Change the liked games. <br> Save changes. 
-|Cleanup	|Refresh|
 
 
 
