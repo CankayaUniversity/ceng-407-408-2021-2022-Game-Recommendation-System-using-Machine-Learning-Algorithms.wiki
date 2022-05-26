@@ -82,31 +82,19 @@ The user must have an internet connection and an android phone.
 
 ## 3.2 Functional Requirements
 
-![Use Case Diagram](https://media.discordapp.net/attachments/524985193157885953/979049157245411328/aa.png)
+![Use Case Diagram](https://media.discordapp.net/attachments/922156535491231787/979412576779763782/Adsz.png?width=720&height=405)
 
 <br>
 <br>
 
 
 <br>
+
+
 
 | | |
 | -- | -- |
 | Use Case Number | 1 |
-| Use case Name |  Edit Profile |
-| Summary | Edit users profile |
-| Actor | User |
-| Trigger |  Actor clicks on Edit Profile Button |
-| Precondition | Actors must have access to the internet. <br> Actor must view his/her profile. <br> Actor clicks Edit profile button  <br> 
-| Scenario | Actor clicks on the 3 lines from the top left corner. <br> Actor clicks the view profile button. <br> Actor clicks on the edit profile button. <br> Actors can upload a new profile picture. <br> Actors can type a new description for their profile. <br> Actor clicks on the save changes button.
-| Exceptional Situations & Alternative Flow | Lost connection to the internet. |
-| Postcondition | Actors' updated profiles will be displayed |
-
-<br>
-
-| | |
-| -- | -- |
-| Use Case Number | 2 |
 | Use Case Name | Login |
 | Summary | User logs in the system.|
 | Actor | User |
@@ -120,7 +108,7 @@ The user must have an internet connection and an android phone.
 
 | | |
 | -- | -- |
-| Use Case Number | 3 |
+| Use Case Number | 2 |
 | Use Case Name | Register |
 | Summary | Actor registers to the system |
 | Actor | User |
@@ -134,7 +122,7 @@ The user must have an internet connection and an android phone.
 
 | | |
 | -- | -- |
-| Use Case Number | 4 |
+| Use Case Number | 3 |
 | Use Case Name | Choose Liked Games |
 | Summary | Actors choose the games they have played and liked at the first login after registration |
 | Actor |  User |
@@ -144,25 +132,12 @@ The user must have an internet connection and an android phone.
 | Exceptional Situations & Alternative Flow | The actor’s phone may not be connected to the Internet. <br> Actor must check the internet connection. <br> Server could be under maintenance. <br> Actor must restart the application. |
 
 
-<br>
-
-| | |
-| -- | -- |
-| Use Case Number | 5 |
-| Use Case Name | Edit Liked Games |
-| Summary | Edit the existing liked games |
-| Actor | User |
-| Trigger | Actors click on the Change Liked Games button on their profile |
-| Precondition | Actors already liked some games on their first login |
-| Scenario | Actors enter their profile. <br> Actors click on Change Liked Games. <br> Actors choose or discard their liked games. <br> They click Save and redirect to their profile page. |
-| Exceptional Situations & Alternative Flow | - |	
-| Postcondition | Actors change their liked games. |
 
 <br>
 
 | | |
 | -- | -- |
-| Use Case Number | 6 |
+| Use Case Number | 4 |
 | Use Case Name | Search for Games |
 | Summary | Actors write the keywords for the game they are looking for. |
 | Actor | User |
@@ -176,7 +151,7 @@ The user must have an internet connection and an android phone.
 
 | | |
 | -- | -- |
-| Use Case Number | 7 |
+| Use Case Number | 5 |
 | Use Case Name | Rate the Games |
 | Summary | Actors rate the games scaling from 1-5. |
 | Actor | User |
@@ -193,7 +168,7 @@ The user must have an internet connection and an android phone.
 
 | | |
 | -- | -- |
-| Use Case Number | 8 |
+| Use Case Number | 6 |
 | Use Case Name | Check Recommended Games |
 | Summary | Actors check the recommendation page to see recommended games. |
 | Actor | User |
@@ -207,7 +182,7 @@ The user must have an internet connection and an android phone.
 
 | | |
 | -- | -- |
-| Use Case Number | 9 |
+| Use Case Number | 7 |
 | Use Case Name | Create Model |
 | Summary | System recommendation algorithm creates model |
 | Actor | User, System |
@@ -221,7 +196,7 @@ The user must have an internet connection and an android phone.
 
 | | |
 | -- | -- |
-| Use Case Number | 10 |
+| Use Case Number | 8 |
 | Use Case Name | Update Model |
 | Summary | Every 24 hours System updates model. |
 | Actor | System |
@@ -235,7 +210,7 @@ The user must have an internet connection and an android phone.
 
 | | |
 | -- | -- |
-| Use Case Number | 11 |
+| Use Case Number | 9 |
 | Use Case Name | Get Recommendations |
 | Summary | User views the recommendations. |
 | Actor | User |
