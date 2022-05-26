@@ -364,7 +364,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 |Priority	|Medium
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Game Profile button should be displayed.
-|Setup	|Profile  button should be accessible.
+|Setup	|Game Profile  button should be accessible.
 |Procedure	|Click on the Game Profile button. 
 |Cleanup	|Logout|
 
