@@ -22,9 +22,6 @@ The games have their own pages. Photos of the games, information and necessary i
 The games recommended by the system will be here. Here are the recommended games with the photo and their names below.
 <br><br>
 ![](https://media.discordapp.net/attachments/922156535491231787/977621609982595182/WhatsApp_Image_2022-05-21_at_19.43.34.jpeg?width=316&height=676)
-## 7)	User Page
-On this page, users can see the games they rated for, and they can also change their rates here if they wish.
-
 
 
 
