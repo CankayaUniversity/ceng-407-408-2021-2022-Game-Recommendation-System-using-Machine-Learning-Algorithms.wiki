@@ -52,7 +52,7 @@ RecoSystem is developed with machine learning algorithms to recommend games whic
 * Users must have an internet connection.
 * When users register, they can choose the genres they like from the game types on the screen.
 * Users can rate the recommended games.
-* Users can navigate through sections like homepage, profile, game profile.
+* Users can navigate through sections like homepage, game profile.
 
 ### 2.2.2 System
 * System provides model with algorithm.
