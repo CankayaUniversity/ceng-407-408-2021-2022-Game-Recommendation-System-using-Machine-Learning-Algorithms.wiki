@@ -49,47 +49,47 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 ## 6.1 Register Button (REG.BTN)
 |TC ID | Requirements | Priority | Scenario|
 | -- | -- | -- | -- |
-| REG.BTN.01	| 3.2.3	| H	| Select 'Register' button and there will open register page
-| REG.BTN.02	| 3.2.3	| H	| Enter non-existing username and non-existing email with valid password.
-| REG.BTN.03	| 3.2.3	| H	| Enter non-existing username and non-existing email with invalid password.
-| REG.BTN.04	| 3.2.3	| H	| Enter existing username and non-existing email with valid password.
-| REG.BTN.05	| 3.2.3	| H	| Enter existing username and non-existing email with invalid password.
-| REG.BTN.06	| 3.2.3	| H	| Enter non-existing username and existing email with valid password.
-| REG.BTN.07	| 3.2.3	| H	| Enter non-existing username and existing email with invalid password.
-| REG.BTN.08	| 3.2.3	| H 	| Enter existing username and existing email with valid password.
-| REG.BTN.09	| 3.2.3	| H	| Enter existing username and existing email with invalid password.
-| REG.BTN.10	| 3.2.3	| H	| Leave the username or email or password fields blank.
+| REG.BTN.01	| 3.2.2	| H	| Select 'Register' button and there will open register page
+| REG.BTN.02	| 3.2.2	| H	| Enter non-existing username and non-existing email with valid password.
+| REG.BTN.03	| 3.2.2	| H	| Enter non-existing username and non-existing email with invalid password.
+| REG.BTN.04	| 3.2.2	| H	| Enter existing username and non-existing email with valid password.
+| REG.BTN.05	| 3.2.2	| H	| Enter existing username and non-existing email with invalid password.
+| REG.BTN.06	| 3.2.2	| H	| Enter non-existing username and existing email with valid password.
+| REG.BTN.07	| 3.2.2	| H	| Enter non-existing username and existing email with invalid password.
+| REG.BTN.08	| 3.2.2	| H 	| Enter existing username and existing email with valid password.
+| REG.BTN.09	| 3.2.2	| H	| Enter existing username and existing email with invalid password.
+| REG.BTN.10	| 3.2.2	| H	| Leave the username or email or password fields blank.
 
 ## 6.2 Login Button (LOG.BTN)
 |TC ID | Requirements | Priority | Scenario|
 | -- | -- | -- | -- |
-|LOG.BTN.01	|3.2.2	|H	|Select ‘Login’ button and there will open login page.
-|LOG.BTN.02	|3.2.2	|H	|Enter existing username with invalid password.
-|LOG.BTN.03	|3.2.2	|H	|Enter non-existing username with invalid password.
-|LOG.BTN.04	|3.2.2	|H	|Enter existing username with valid password.
-|LOG.BTN.05	|3.2.2	|H	|Enter non-existing username with valid password.
+|LOG.BTN.01	|3.2.1	|H	|Select ‘Login’ button and there will open login page.
+|LOG.BTN.02	|3.2.1	|H	|Enter existing username with invalid password.
+|LOG.BTN.03	|3.2.1	|H	|Enter non-existing username with invalid password.
+|LOG.BTN.04	|3.2.1	|H	|Enter existing username with valid password.
+|LOG.BTN.05	|3.2.1	|H	|Enter non-existing username with valid password.
 
 ## 6.3 Search Button (SRCH.BTN)
 |TC ID | Requirements | Priority | Scenario|
 | -- | -- | -- | -- |
-|SRCH.BTN.01	|3.2.6	|M	|Search for existing game name.
-|SRCH.BTN.02	|3.2.6	|M	|Search for non-existing game name.
+|SRCH.BTN.01	|3.2.4	|M	|Search for existing game name.
+|SRCH.BTN.02	|3.2.4	|M	|Search for non-existing game name.
 
 ## 6.4 Get Recommendation Button (REC.BTN)
 |TC ID | Requirements | Priority | Scenario|
 | -- | -- | -- | -- |
-|REC.BTN.01	|3.2.13	|H	|Select 'Get Recommendation' button and there will open this page.
+|REC.BTN.01	|3.2.6	|H	|Select 'Get Recommendation' button and there will open this page.
 
 ## 6.5 Rate the Games (RATE.GMS)
 |TC ID | Requirements | Priority | Scenario|
 | -- | -- | -- | -- |
-|RATE.GMS.01	|3.2.7	|H	|Rate the games.
-|RATE.GMS.02	|3.2.7	|H	|Leave the rating area empty.
+|RATE.GMS.01	|3.2.5	|H	|Rate the games.
+|RATE.GMS.02	|3.2.5	|H	|Leave the rating area empty.
 
 ## 6.6 Game Profile Button (PRFL.BTN)
 |TC ID | Requirements | Priority | Scenario|
 | -- | -- | -- | -- |
-|PRFL.BTN.01	|3.2.1	|M	|Select 'Game Profile' button and there will open this page.
+|PRFL.BTN.01	|3.2.4	|M	|Select 'Game Profile' button and there will open this page.
 
 
 # 7. Detailed Test Cases
@@ -98,7 +98,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | REG.BTN.01|
 |Purpose |'Register' button and there will open register page 
-| Requirements |3.2.3 |
+| Requirements |3.2.2 |
  | Priority |High  |
 | Estimated Time Needed |Less than 1 minute  |
 | Dependency | Register page should be displayed|  
@@ -111,7 +111,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | REG.BTN.02|
 |Purpose	|Enter non-existing username and non-existing email with valid password.
-|Requirements	|3.2.3
+|Requirements	|3.2.2
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Register page should be displayed
@@ -124,7 +124,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | REG.BTN.03|
 |Purpose	|Enter non-existing username and non-existing email with invalid password.
-|Requirements	|3.2.3
+|Requirements	|3.2.2
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Register page should be displayed
@@ -137,7 +137,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | REG.BTN.04|
 |Purpose	|Enter existing username and non-existing email with valid password.
-|Requirements	|3.2.3
+|Requirements	|3.2.2
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Register page should be displayed
@@ -150,7 +150,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | REG.BTN.05|
 |Purpose	|Enter existing username and non-existing email with invalid password.
-|Requirements	|3.2.3
+|Requirements	|3.2.2
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Register page should be displayed
@@ -164,7 +164,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | REG.BTN.06|
 |Purpose	|Enter non-existing username and existing email with valid password.
-|Requirements	|3.2.3
+|Requirements	|3.2.2
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Register page should be displayed
@@ -177,7 +177,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | REG.BTN.07|
 |Purpose	|Enter non-existing username and existing email with invalid password.
-|Requirements	|3.2.3
+|Requirements	|3.2.2
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Register page should be displayed
@@ -190,7 +190,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | REG.BTN.08|
 |Purpose	|Enter existing username and existing email with valid password.
-|Requirements	|3.2.3
+|Requirements	|3.2.2
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Register page should be displayed
@@ -203,7 +203,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | REG.BTN.09|
 |Purpose	|Enter existing username and existing email with invalid password.
-|Requirements	|3.2.3
+|Requirements	|3.2.2
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Register page should be displayed
@@ -216,7 +216,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | REG.BTN.10|
 |Purpose	|Leave the username or email or password fields blank.
-|Requirements	|3.2.3
+|Requirements	|3.2.2
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Register page should be displayed
@@ -229,7 +229,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | LOG.BTN.01|
 |Purpose	|Select ‘Login’ button and there will open login page.
-|Requirements	|3.2.2
+|Requirements	|3.2.1
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Login page should be displayed.
@@ -242,7 +242,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | LOG.BTN.02|
 |Purpose	|Enter existing username with invalid password.
-|Requirements	|3.2.2
+|Requirements	|3.2.1
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Login page should be displayed.
@@ -255,7 +255,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | LOG.BTN.03|
 |Purpose	|Enter non-existing username with invalid password.
-|Requirements	|3.2.2
+|Requirements	|3.2.1
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Login page should be displayed.
@@ -268,7 +268,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | LOG.BTN.04|
 |Purpose	|Enter existing username with valid password.
-|Requirements	|3.2.2
+|Requirements	|3.2.1
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Login page should be displayed.
@@ -281,7 +281,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | LOG.BTN.05|
 |Purpose	|Enter non-existing username with valid password.
-|Requirements	|3.2.2
+|Requirements	|3.2.1
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Login page should be displayed.
@@ -294,7 +294,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | SRCH.BTN.01|
 |Purpose	|Search for existing game name.
-|Requirements	|3.2.6
+|Requirements	|3.2.4
 |Priority	|Medium
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Search button should be displayed.
@@ -307,7 +307,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | SRCH.BTN.02|
 |Purpose	|Search for non-existing game name.
-|Requirements	|3.2.6
+|Requirements	|3.2.4
 |Priority	|Medium
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Search button should be displayed.
@@ -321,7 +321,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | REC.BTN.01|
 |Purpose	|Select 'Get Recommendation' button and there will open this page.
-|Requirements	|3.2.13
+|Requirements	|3.2.6
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Get Recommendation button should be displayed.
@@ -334,7 +334,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | RATE.GMS.01|
 |Purpose	|Rate the games.
-|Requirements	|3.2.7
+|Requirements	|3.2.5
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Rate Games button should be displayed.
@@ -347,7 +347,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | RATE.GMS.02|
 |Purpose	|Leave the rating area empty.
-|Requirements	|3.2.7
+|Requirements	|3.2.5
 |Priority	|High
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Rate Games button should be displayed.
@@ -360,7 +360,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | -- | -- |
 |TC ID | PRFL.BTN.01|
 |Purpose	|Select 'Game Profile' button and there will open this page
-|Requirements	|3.2.1
+|Requirements	|3.2.4
 |Priority	|Medium
 |Estimated Time Needed	|Less than 1 minute
 |Dependency	|Game Profile button should be displayed.
