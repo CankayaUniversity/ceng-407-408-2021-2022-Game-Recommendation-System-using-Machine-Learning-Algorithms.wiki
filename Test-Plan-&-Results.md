@@ -372,29 +372,29 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 
 
 # 8. Individual Test Results
-|TC ID | Requirements | Priority | Result|
-| -- | -- | -- | -- |
-| REG.BTN.01	| 3.2.2	| H	|  Passed
-| REG.BTN.02	| 3.2.2	| H	| Passed
-| REG.BTN.03	| 3.2.2	| H	| Passed
-| REG.BTN.04	| 3.2.2	| H	| Passed
-| REG.BTN.05	| 3.2.2	| H	| Passed
-| REG.BTN.06	| 3.2.2	| H	| Passed
-| REG.BTN.07	| 3.2.2	| H	| Passed
-| REG.BTN.08	| 3.2.2	| H 	| Passed
-| REG.BTN.09	| 3.2.2	| H	| Passed
-| REG.BTN.10	| 3.2.2	| H	| Passed
-|LOG.BTN.01	|3.2.1	|H	| Passed
-|LOG.BTN.02	|3.2.1	|H	| Passed
-|LOG.BTN.03	|3.2.1	|H	| Passed
-|LOG.BTN.04	|3.2.1	|H	| Passed
-|LOG.BTN.05	|3.2.1	|H	| Passed
-|SRCH.BTN.01	|3.2.4	|M	| Passed
-|SRCH.BTN.02	|3.2.4	|M	| Passed
-|REC.BTN.01	|3.2.6	|H	| Passed
-|RATE.GMS.01	|3.2.5	|H	| Passed
-|RATE.GMS.02	|3.2.5	|H	| Passed
-|PRFL.BTN.01	|3.2.4	|M	| Passed
+|TC ID | Requirements | Priority | Result | Run By|
+| -- | -- | -- | -- | -- |
+| REG.BTN.01	| 3.2.2	| H	|  Passed | Kutay Kabadaş
+| REG.BTN.02	| 3.2.2	| H	| Passed | Kutay Kabadaş
+| REG.BTN.03	| 3.2.2	| H	| Passed | Kutay Kabadaş
+| REG.BTN.04	| 3.2.2	| H	| Passed | Kutay Kabadaş
+| REG.BTN.05	| 3.2.2	| H	| Passed | Kutay Kabadaş
+| REG.BTN.06	| 3.2.2	| H	| Passed | Kutay Kabadaş
+| REG.BTN.07	| 3.2.2	| H	| Passed | Kutay Kabadaş
+| REG.BTN.08	| 3.2.2	| H 	| Passed | Kutay Kabadaş
+| REG.BTN.09	| 3.2.2	| H	| Passed | Kutay Kabadaş
+| REG.BTN.10	| 3.2.2	| H	| Passed | Kutay Kabadaş
+|LOG.BTN.01	|3.2.1	|H	| Passed | Berfin Varlı
+|LOG.BTN.02	|3.2.1	|H	| Passed| Berfin Varlı
+|LOG.BTN.03	|3.2.1	|H	| Passed| Berfin Varlı
+|LOG.BTN.04	|3.2.1	|H	| Passed| Berfin Varlı
+|LOG.BTN.05	|3.2.1	|H	| Passed| Berfin Varlı
+|SRCH.BTN.01	|3.2.4	|M	| Passed| Berfin Varlı
+|SRCH.BTN.02	|3.2.4	|M	| Passed| Berfin Varlı
+|REC.BTN.01	|3.2.6	|H	| Passed| Tolga Bolat
+|RATE.GMS.01	|3.2.5	|H	| Passed| Tolga Bolat
+|RATE.GMS.02	|3.2.5	|H	| Passed| Tolga Bolat
+|PRFL.BTN.01	|3.2.4	|M	| Passed| Tolga Bolat
 
 
 # 9. Summary of Test Results
