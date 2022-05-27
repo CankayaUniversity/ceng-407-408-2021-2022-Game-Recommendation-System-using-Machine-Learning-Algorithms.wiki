@@ -404,5 +404,7 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-
 | Medium	| 3	| 3	|  3
 | Total	| 21	| 21	|  21
 
+# 10. Exit Criteria
 
+We executed test cases which are given in the above table. All of test cases are passed. Software development process is completed within the estimated timeline successfully. Therefore, exit criteria is provided.
 
