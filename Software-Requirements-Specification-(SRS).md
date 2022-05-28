@@ -36,10 +36,9 @@ RecoSystem is developed with machine learning algorithms to recommend games whic
 * RecoSystem will check its data about the games user rates, checks related games accordingly and, based on the algorithm gets the best results.
 * RecoSystem will use the Python Pandas Data Analysis Library to check its datasets, and display recommendation algorithm results. 
 * RecoSystem redirects the user to the recommendation page which is the outcome of the algorithm.
-* RecoSystem will also use Popularity-Based Recommendation Systems to show users the TOP10 most liked games to help users what the community is rating best.
+* RecoSystem will also show users the TOP10 most liked games to help users what the community is rating best.
 * RecoSystem shows the user all the games the user can like, decreasing accordingly. Also shows users the Top 10 games most liked.
-* Users can rate the games on this page and specify more.
-* If the user views their profile they can see the games that's rated in the past, and the user can change ratings as they like.
+* If the user views game profiles they can see the games description and photos.
 
 
 
@@ -50,7 +49,7 @@ RecoSystem is developed with machine learning algorithms to recommend games whic
 * Users must be familiar with mobile phones.
 * Users will have to use an Android phone and download the application in order to access the system.
 * Users must have an internet connection.
-* When users register, they can choose the genres they like from the game types on the screen.
+* When users register, they can choose the games they like.
 * Users can rate the recommended games.
 * Users can navigate through sections like homepage, game profile.
 
@@ -67,7 +66,7 @@ It will be assumed that users will have an internet connection. Internet connect
 # 3. REQUIREMENTS SPECIFICATION 
 ## 3.1 External Interface Requirements 
 ### 3.1.1. User Interfaces
-The user interface of our application will be in English. However, in later versions there will be multiple language selection options. The system will be quite understandable and easy to use. RecoSystem will be necessary for users to register and login to the application. There will be a home screen, recommendation page, a profile section for users and a game profile section. 
+The user interface of our application will be in English. However, in later versions there will be multiple language selection options. The system will be quite understandable and easy to use. RecoSystem will be necessary for users to register and login to the application. There will be a home screen, recommendation page, and a game profile section. 
 
 ### 3.1.2. Hardware Interfaces 
 Mobile phones support 5.1 lollipop and higher and IOS version is to be decided.
