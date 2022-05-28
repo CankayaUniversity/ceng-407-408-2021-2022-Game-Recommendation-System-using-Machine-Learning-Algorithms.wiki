@@ -4,7 +4,7 @@ The purpose of this project is to design a recommender system that recommends vi
 
 ## 1.2 Scope of the Project
 The purpose of this project is to suggest games using certain algorithms based on games that people play and like. This system aims to help improve user interactions with the similar games that they have played before. With this system, the time it takes to get personalized advice will be reduced. With this system we aim to bring the feature to the Android platform in which users can access the application more easily. The project will contain specific Machine Learning algorithms to match the users history of played games. 
-	First of all, the system will ask the user to choose game genres the user likes. Then, the system will start suggesting games using machine learning algorithms based on the data, which is based on the preferences of other users, and is similar from the database that we will create for the application to the information with the current user. In addition, users can rate the games the user has played and liked before, so the system will be able to make better suggestions. The application will be released to Android platforms, then other platforms in future versions.
+	First of all, the system will ask the user to choose game genres the user likes. Then, the system will start suggesting games using machine learning algorithms based on the data, which is based on the preferences of other users, and is similar from the database that we will create for the application to the information with the current user. In addition, users can rate the games the user has played and liked before, so the system will be able to make better suggestions. The application will be released to Android platforms.
 
 ## 1.3 Glossary
 
@@ -224,7 +224,7 @@ The user must have an internet connection and an android phone.
 
 ## 3.3 Software System attributes 
 ### 3.3.1. Portability 
-RecoSystem is designed for the devices Android version 5.1(Lollipop) and above, so RecoSystem can work for new versions of the Android platform. With the upcoming updates, we are going to release IOS versions.
+RecoSystem is designed for the devices Android version 5.1(Lollipop) and above, so RecoSystem can work for new versions of the Android platform.
 	
 ### 3.3.2. Usability 
 * Software should be able to let users see images clearly.
