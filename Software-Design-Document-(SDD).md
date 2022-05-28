@@ -67,7 +67,7 @@ Database Server: The data or backend layer of a web application is the database 
 
 
 ## 3.2 User Liked Games Page
-After choosing your favorite game tags, a page appears where you can rate the games you have played and liked before.
+After registration, a page appears where you can rate the games you have played and liked before.
 <br><br>
 ![Liked Games](https://media.discordapp.net/attachments/895701374162051086/925819597427466301/unknown.png?width=543&height=676)
 
