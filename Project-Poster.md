@@ -1,0 +1,1 @@
+[Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-System-using-Machine-Learning-Algorithms/blob/main/Project%20Wiki/Project_Poster.pdf)
