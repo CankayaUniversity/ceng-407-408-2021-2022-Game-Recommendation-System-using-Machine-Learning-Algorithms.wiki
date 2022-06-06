@@ -19,4 +19,5 @@ Tolga Bolat 201711008<br>
 [Test Plan & Results](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-System-using-Machine-Learning-Algorithms/wiki/Test-Plan-&-Result) <br>
 [User Manual](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-System-using-Machine-Learning-Algorithms/wiki/User-Manual) <br>
 [Project Report (408)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-System-using-Machine-Learning-Algorithms/wiki/Project-Report-(408)) <br>
-[Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-System-using-Machine-Learning-Algorithms/wiki/Project-Poster)
+[Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Game-Recommendation-System-using-Machine-Learning-Algorithms/wiki/Project-Poster) <br>
+[Project Demo Video](https://www.youtube.com/watch?v=7twK0SGXGPA)
